@@ -1,5 +1,9 @@
 # Introductions to Payment Request API
 
+## W3C
+
+* [Web Payments Overview 1.0](https://www.w3.org/TR/webpayments-overview/)
+
 ## Google
 
 * [Zach Koch introduction at Chrome Dev Summit 2016](https://www.youtube.com/watch?v=U0LkQijSeko)
