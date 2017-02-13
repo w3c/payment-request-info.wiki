@@ -1,4 +1,4 @@
-= Recommend a Payment App when User Has No Apps =
+# Recommend a Payment App when User Has No Apps
 
 If you select to pay with TommyPay on this merchant page, it tries to call PaymentRequest.show(), while intercepting the NOT_SUPPORTED_ERR exception. If this payment method is not supported, it redirects to the signup page for TommyPay. This code looks something like this:
 
