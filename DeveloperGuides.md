@@ -5,4 +5,8 @@ This is a list of developer guides for using Payment Request API. See also [Code
 * [Google Payment Request API: an Integration Guide](https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/)
 * [Integrating Android Pay into Payment Request](https://developers.google.com/web/fundamentals/discovery-and-monetization/payment-request/android-pay)
 
+## Microsoft
+
+* [Payment Request API in Edge](https://docs.microsoft.com/en-us/microsoft-edge/dev-guide/device/payment-request-api)
+
 ## User Experience Patterns
