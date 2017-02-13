@@ -18,3 +18,7 @@ request.show()
 </pre>
 
 Since we pass the url to the current page as redirect_url to the signup page, the signup page is able to redirect back to the merchant upon successful signup, so that the checkout process can continue seamlessly.
+
+# Code Examples from Google Developer Guide
+
+* [PaymentRequest Samples](https://googlechrome.github.io/samples/paymentrequest/)
