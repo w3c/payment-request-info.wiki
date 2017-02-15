@@ -1,3 +1,7 @@
+# Feature Detect Support for Payment Request API
+
+* Show feature detection
+
 # Show a Payment Request Button Only if User Can Make Payments
 
 * Write up example showing use of canMakePayment().
