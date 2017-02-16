@@ -11,4 +11,6 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 ## User Experience Patterns
 
-### Privacy considerations
+## Privacy considerations
+
+## Security considerations
