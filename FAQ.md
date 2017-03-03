@@ -85,10 +85,12 @@ Other payment methods may involve additional integration. For example, an organi
 
 ## What wallets do I need to support?
 
-It is helpful to break this down into multiple questions:
+It is not W3C's role to recommend software to merchants. However, we think it is helpful to recast this question as multiple questions:
 
 * What payment methods do I want to accept (e.g., card payments, credit transfers, PayPal, Alipay, etc.)?
-* How do I support payment apps 
+  * Merchants make a business decision which payment methods they choose to accept. 
+* What is necessary to support a particular payment app?
+  * For proprietary payment methods, the payment owner determines the software integration requirements. For payment methods that may be implemented by multiple payment apps, there is expected to be no software integration beyond handling the data returned by the payment app through Payment Request API.
 
 # Security Questions
 
