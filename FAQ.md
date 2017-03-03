@@ -49,10 +49,14 @@ Two ways:
 * [Basic Card Payment](https://www.w3.org/TR/payment-method-basic-card/) is in active development by the [Web Payments Working Group](https://www.w3.org/Payments/WG/)
 * W3C is also discussing proposals for two more payment method specifications about Tokenized Card Payments and Credit Transfers. Those are not yet formal deliverables of the Web Payments Working Group
 
-## What payment methods are available today with the API?
+## What payment methods are available today to be used with the API?
 
 * The primary payment method is "basic-card". This is being supported by browsers (acting as payment apps) as well as a number of proprietary payment apps.
 * @@Add more information about proprietary payment methods we know about today.
+
+## Can merchants express preferences for payment methods?
+
+Yes. Payment Request API supports an ordered list of accepted payment methods. Browser, in turn, can make use of this information when displaying matching user payment apps.
 
 # Payment App Questions
 
@@ -80,6 +84,16 @@ Because the specifications are still in development, there are not many payment 
 
 * A number of browsers implement "basic card" and thus act as payment apps for that payment method.
 * Some browsers are working to support native payment apps such as Alipay, Samsung Pay, PayPal, and others
+
+## Can merchants recommend payment apps to the user?
+
+Yes, via their Web site, but not through Payment Request API.
+
+## Can merchants affect the order of matching payment apps displayed to the user?
+
+Only indirectly, through the ordered list of payment methods.
+
+The Web Payments Working Group is also discussing whether to support merchant-supplied payment app preferences that might be taken into account when the browser displays matching payment apps (already registered by the user). However, there is not yet consensus for such a feature.
 
 # Checkout Page Questions
 
