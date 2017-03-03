@@ -92,9 +92,9 @@ More or less. Because the phrase "digital wallet" means different things to diff
 
 We expect there to be multiple ways to discover and register payment apps, including visiting Web sites ("Web-based payment apps") and downloading payment apps from mobile operating system stores.
 
-## Web apps can be either native (mobile) apps or Web apps?
+## Are payment apps native mobile apps or Web apps? 
 
-By design, yes. The Web Payments Working Group is working on a specification for how Web applications register to handle payment requests. The Web Payments Working Group is not discussing the integration of native payment apps on proprietary platforms; that is being manged by the owners of those platforms.
+By design, both. The Web Payments Working Group is working on a specification for how Web applications register to handle payment requests. The Web Payments Working Group is not discussing the integration of native payment apps on proprietary platforms; that is being manged by the owners of those platforms.
 
 ## How do browser know which payment apps the user has?
 
