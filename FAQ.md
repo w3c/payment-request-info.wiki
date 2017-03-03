@@ -6,8 +6,8 @@
 * [Payment App Display and Ordering Questions](#payment-app-display-and-ordering-questions)
 * [Checkout Page Questions](#checkout-page-questions)
 * [Security Questions](#security-questions)
-* [Relationship to Other Standards](#relationship-to-other-standards)
 * [Deployment status questions](#status-questions)
+* [Relationship to Other Standards](#relationship-to-other-standards)
 
 # General Questions
 
@@ -215,13 +215,6 @@ Note: W3C's Web Authentication Working Group is working on new standards for str
 
 A. @@
 
-# Relationship to Other Standards
-
-## What is the relationship to ISO 20022 messages?
-
-There is mostly no relationship. The Payment Request API facilitates data collection and exchange, but does not specify the shape of the data. Whether merchants receive data through a Web form or through Payment Request API, they still need to transform it on the backend into the messages and formats required by different payment systems. 
-
-W3C's payment method specifications have a slightly closer relationship to ISO 20022 (or other message formats) because they describe the data that flows through the Payment Request API "pipe." W3C is seeking to align the field names in its payment method specifications with those used in other common standards. Please note that strictly speaking it is not required for interoperability because data still needs to be formatted according to the requirements of each payment system. However we do help terminology alignment will make it easier to do so.
 
 # Deployment Status Questions
 
@@ -244,3 +237,11 @@ The specifications are still drafts, and implementations are still changing. How
 ## Which merchants use this today?
 
 * @@What information can we provide here?
+
+# Relationship to Other Standards
+
+## What is the relationship to ISO 20022 messages?
+
+There is mostly no relationship. The Payment Request API facilitates data collection and exchange, but does not specify the shape of the data. Whether merchants receive data through a Web form or through Payment Request API, they still need to transform it on the backend into the messages and formats required by different payment systems. 
+
+W3C's payment method specifications have a slightly closer relationship to ISO 20022 (or other message formats) because they describe the data that flows through the Payment Request API "pipe." W3C is seeking to align the field names in its payment method specifications with those used in other common standards. Please note that strictly speaking it is not required for interoperability because data still needs to be formatted according to the requirements of each payment system. However we do help terminology alignment will make it easier to do so.
