@@ -31,6 +31,32 @@ In general, multiple payment apps may implement the same payment method. However
 
 In cases where multiple payment apps may service a given payment method (e.g., "basic card"), the merchant does not have to worry about '''software''' integration. The merchant requests '''data''' through the Payment Request API. The merchant (or their payment service provider) needs to manage that data on the backend, but there is no additional software integration necessary. In the same way, decoupling frees the user to choose their preferred payment app.
 
+# Payment Method Questions
+
+## Can any payment method be used with the API?
+
+By design, yes. Payment Request API is designed to work with a large number of payment methods, including pull methods (such as card payments) and push methods (such as credit transfers).
+
+## How are payment methods identified?
+
+Two ways:
+
+* Payment methods defined by W3C are identified by short strings such as "basic-card". Each payment method specification from W3C includes the short string for identifying that payment method.
+* Payment methods defined by other parties are identified by URLs. This enables any party to publish a payment method that may be referenced by merchants.
+
+## What payment methods is W3C defining?
+
+* [Basic Card Payment](https://www.w3.org/TR/payment-method-basic-card/) is in active development by the [Web Payments Working Group](https://www.w3.org/Payments/WG/)
+* W3C is also discussing proposals for two more payment method specifications about Tokenized Card Payments and Credit Transfers. Those are not yet formal deliverables of the Web Payments Working Group
+
+
+## What payment methods are available today with the API?
+
+* The primary payment method is "basic-card". This is being supported by browsers (acting as payment apps) as well as a number of proprietary payment apps.
+* @@Add more information about proprietary payment methods we know about today.
+
+
+
 # Payment App Questions
 
 ## Is a payment app just a digital wallet?
