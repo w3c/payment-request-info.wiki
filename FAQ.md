@@ -14,7 +14,36 @@ Payment Request API enables a user to complete a transaction more easily by reus
 * The browser determines which of the user's "payment apps" it knows about support the merchants accepted payment methods. The browser displays those matching payment apps to the user. If the merchant has asked the browser to help collect a shipping address or other data, the browser presents stored data for user selection (or prompts the user to enter new data).
 * The user selects a payment app to pay. The payment app may involve further user interaction (e.g., to authenticate). Upon completion, the payment app returns data through the API back to the merchant.
 
-# User Experience Questions
+# What is the difference between a Payment Method and a Payment App?
+
+In the Payment Request API ecosystem, we decouple the data required to make a payment from the software used to collect that data and initiate payment processing. 
+
+A payment method is characterized by the data that the merchant provides to the payer and receives from the payer in order to be paid. 
+
+* Example: For a basic card payment method, the merchant provides no data to the payer and receives from the payer card number, expiration date, etc.
+* Example: For a credit transfer payment method, the merchant provides information about the merchant account, etc. and receives from the payer information about processing date, transaction codes, etc.
+
+A payment app is the software that the user uses to pay. A payment app may support one or more payment methods. Payment apps may be implemented using a variety of technologies, including those of native operating systems or Web technologies, or a hybrid. Browsers may also act as payment apps, storing user credentials such as card information. The Payment Request API and Payment App API do not address the internal workings of payment apps, only how they communicate with the browser.
+
+In general, multiple payment apps may implement the same payment method. However, there are a important cases where there is only one payment app authorized to support a (proprietary) payment method.
+
+# Why is the significance of the Payment Method / Payment App distinction?
+
+In cases where multiple payment apps may service a given payment method (e.g., "basic card"), the merchant does not have to worry about '''software''' integration. The merchant requests '''data''' through the Payment Request API. The merchant (or their payment service provider) needs to manage that data on the backend, but there is no additional software integration necessary. In the same way, decoupling frees the user to choose their preferred payment app.
+
+# Payment App Questions
+
+# How do users get payment apps?
+
+We expect there to be multiple ways to discover and register payment apps, including visiting Web sites ("Web-based payment apps") and downloading payment apps from mobile operating system stores.
+
+# How do browser know which payment apps the user has?
+
+The Web Payments Working Group is developing a specification that defines how this registration takes place for Web-based payment apps. The goal of the Web Payments Working Group is to establish a single registration mechanism for user agents on any system.
+
+For payment apps built with native (proprietary) technology, the browser or underlying operating system determine the registration mechanism, and it may vary from system to system.
+
+# Checkout Page Questions
 
 ##What does the button look like that merchants will use with this API?
 
@@ -30,8 +59,22 @@ Some merchants may wish to replace a set of existing buttons (for different paym
 
 Other merchants may wish to mix existing buttons with a new button for Payment Request API.
 
-
 # Merchant Questions
+
+# Security Questions
+
+##Does the API address user authentication?
+
+No. 
+
+There are (at least) two types of user authentication:
+
+* Merchant authentication of the user (e.g., the user logs into their account with the merchant).
+* Payment app authentication of the user (e.g., by providing a CVV code, through name/password, or through multi-factor authentication).
+
+Both of these lie outside the scope of the Payment Request API specification. 
+
+Note: W3C's Web Authentication Working Group is working on new standards for strong authentication on the Web.
 
 # Developer Questions
 
