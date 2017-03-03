@@ -26,10 +26,6 @@ Payment Request API enables a user to complete a transaction more easily by reus
 * The browser determines which of the user's "payment apps" it knows about support the merchants accepted payment methods. The browser displays those matching payment apps to the user. If the merchant has asked the browser to help collect a shipping address or other data, the browser presents stored data for user selection (or prompts the user to enter new data).
 * The user selects a payment app to pay. The payment app may involve further user interaction (e.g., to authenticate). Upon completion, the payment app returns data through the API back to the merchant.
 
-##Is Payment Request API just for the Web?
-
-In theory, no. In practice, we expect it to be mostly implemented by browsers and other Web software. 
-
 ##What are the primary benefits of the API?
 
 * Improved user experience in a variety of ways including: less typing, consistency across Web sites, consistency across browsers and operating systems, and new browser features to streamline checkout.
@@ -272,6 +268,10 @@ The specifications are still drafts, and implementations are still changing. How
 ## When does W3C expect the standard to be completed?
 
 * The Web Payments Working Group charter sets an expectation that Payment Request API will become a W3C Recommendation by the end of 2017. That will depend in part on the extent of interoperable implementations.  
+
+##Is Payment Request API just for the Web?
+
+In theory, no. In practice, we expect it to be mostly implemented by browsers and other Web software. 
 
 # Relationship to Other Standards
 
