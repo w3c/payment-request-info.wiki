@@ -185,7 +185,15 @@ It is not W3C's role to recommend software to merchants. However, we think it is
 
 # Security Questions
 
-##Does the API address user authentication?
+##How does the browser store information securely?
+
+Browsers use a variety of mechanisms to store sensitive user information. For details, please contact the relevant browser vendor. 
+
+##How do payment apps store information securely?
+
+That is an implementation detail for each payment app.
+
+##Does the API include user authentication?
 
 No. 
 
