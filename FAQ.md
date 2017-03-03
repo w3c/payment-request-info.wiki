@@ -87,7 +87,7 @@ For example, if today the merchant collects credit card data through a Web form,
 
 Other payment methods may involve additional integration. For example, an organization that owns a proprietary payment method may require software integration beyond what the Payment Request API does. 
 
-## What wallets do I need to support?
+## What payment apps do I need to support?
 
 It is not W3C's role to recommend software to merchants. However, we think it is helpful to recast this question as multiple questions:
 
