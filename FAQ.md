@@ -58,7 +58,7 @@ Two ways:
 
 Yes. Payment Request API supports an ordered list of accepted payment methods. Browser, in turn, can make use of this information when displaying matching user payment apps.
 
-# Payment App Questions
+# General Payment App Questions
 
 ## Is a payment app just a digital wallet?
 
@@ -74,10 +74,6 @@ The Web Payments Working Group is developing a specification that defines how th
 
 For payment apps built with native (proprietary) technology, the browser or underlying operating system determine the registration mechanism, and it may vary from system to system.
 
-## How do merchants know which payment apps the user has?
-
-In order to protect user privacy, merchants have access to very limited information about the user's environment. Payment Request API does support a limited query mechanism to let the merchant determine whether the user has "anything" that can be used with Payment Request API, but that does not provide information about specific software. This piece of information enables merchants to detect support for the Payment Request API and therefore show a checkout page that uses the API, or else to create a fallback page if the user is not ready to pay with some payment app.
-
 ## What payment apps work with this API today?
 
 Because the specifications are still in development, there are not many payment apps today that use the API. We are aware of the following:
@@ -85,9 +81,19 @@ Because the specifications are still in development, there are not many payment 
 * A number of browsers implement "basic card" and thus act as payment apps for that payment method.
 * Some browsers are working to support native payment apps such as Alipay, Samsung Pay, PayPal, and others
 
+# Payment App Display Questions
+
+## How do merchants know which payment apps the user has?
+
+In order to protect user privacy, merchants have access to very limited information about the user's environment. Payment Request API does support a limited query mechanism to let the merchant determine whether the user has "anything" that can be used with Payment Request API, but that does not provide information about specific software. This piece of information enables merchants to detect support for the Payment Request API and therefore show a checkout page that uses the API, or else to create a fallback page if the user is not ready to pay with some payment app.
+
 ## Can merchants recommend payment apps to the user?
 
 Yes, via their Web site, but not through Payment Request API.
+
+## How are matching payment apps displayed to the user?
+
+That depends on the individual browser. Display may vary from browser to browser, from desktop to mobile, and so on.
 
 ## Can merchants affect the order of matching payment apps displayed to the user?
 
