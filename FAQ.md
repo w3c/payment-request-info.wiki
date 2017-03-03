@@ -1,3 +1,7 @@
+# Table of Contents
+
+* [[#general-questions]]
+
 # General Questions
 
 ##What is the purpose of the Payment Request API?
