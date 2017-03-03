@@ -251,7 +251,7 @@ All major browser vendors are currently implementing the specifications. The spe
 
 ## How do I know whether a given browser has implemented Payment Request API?
 
-*@Describe JavaScript feature detection.
+Through standard JavaScript feature detection. For details, see our [developer guide](https://github.com/w3c/payment-request-info/wiki/DeveloperGuides).
 
 ## When do you expect broad interoperability?
 
