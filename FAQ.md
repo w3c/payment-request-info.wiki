@@ -45,6 +45,13 @@ For payment apps built with native (proprietary) technology, the browser or unde
 
 # Checkout Page Questions
 
+##How will checkout pages change as a result of this API?
+
+Merchants can simplify checkout pages in several ways, including:
+
+* They will not need to use the checkout page to collect shipping and other common data; the browser can provide that more quickly if the user has already stored it.
+* They will not need to ask users to pick a payment method. Instead, they can provide a single button that causes the browser to display relevant payment apps.
+
 ##What does the button look like that merchants will use with this API?
 
 There is no requirement to use a particular button; the API may be used one or more times on a checkout page with different payment methods and different buttons.
