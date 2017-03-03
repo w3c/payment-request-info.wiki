@@ -1,3 +1,5 @@
+'''Status''': This document is a DRAFT for discussion by the Web Payments Working Group. It does not reflect consensus and may include errors.
+
 # Table of Contents
 
 * [General Questions](#general-questions)
