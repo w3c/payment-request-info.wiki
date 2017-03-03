@@ -89,7 +89,7 @@ In order to protect user privacy, merchants have access to very limited informat
 
 ## Can merchants recommend payment apps to the user?
 
-Yes, via their Web site, but not through Payment Request API.
+Yes, via their Web site, but not through Payment Request API. Until the user has registered a payment app, it is not eligible to appear in the list of matching payment apps for a transaction.
 
 ## How are matching payment apps displayed to the user?
 
