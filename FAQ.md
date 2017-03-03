@@ -32,6 +32,11 @@ Payment Request API enables a user to complete a transaction more easily by reus
 * Increased conversion (that is: lower cart abandonment). While we do not yet have significant data to confirm this expectation, Google has reported that autocomplete alone can increase conversions by 25; this API intends to improve on autocomplete.
 * Easier development of checkout pages for merchants or their service providers.
 * Improved security. Payment Request API has the potential to reduce opportunities for fraud, and may facilitate the adoption of more secure payment methods.
+* Lower liability. In the past, to create a streamlined user experience, merchants needed to store user payment credentials. This is no longer necessary, which may help reduce some merchant liability.
+
+##What are the primary risks of the API?
+
+* Payment Request API enables merchants to "hand off" the collection of payment credentials to payment apps. This lowers the burden for merchants to build a checkout experience and the improved user experience is expected to increase conversions. This implies, however, that when they do so, merchants do not control some aspects of the user experience. 
 
 # Payment Method Questions
 
