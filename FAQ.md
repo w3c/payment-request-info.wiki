@@ -238,6 +238,10 @@ The specifications are still drafts, and implementations are still changing. How
 
 * @@What information can we provide here?
 
+## When does W3C expect the standard to be completed?
+
+* The Web Payments Working Group charter sets an expectation that Payment Request API will become a W3C Recommendation by the end of 2017. That will depend in part on the extent of interoperable implementations.  
+
 # Relationship to Other Standards
 
 ## What is the relationship to ISO 20022 messages?
