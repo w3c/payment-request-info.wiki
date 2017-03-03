@@ -112,9 +112,13 @@ The answer depends on the payment method.
 
 For example, if today the merchant collects credit card data through a Web form, the merchant (or payment service provider) will receive the same data through the Payment Request API and will still need to manage it however that is done today. 
 
-Other payment methods may involve additional integration. For example, an organization that owns a proprietary payment method may require software integration beyond what the Payment Request API does. 
+Other payment methods may involve additional software integration, legal agreements, merchant verification, etc. For example, an organization that owns a proprietary payment method may require software integration beyond what the Payment Request API does. 
 
-## What payment apps do I need to support?
+## How does a merchant handle payment response data it receives?
+
+At a high level, the merchant receives the same (or very similar) data through Payment Request API (a JavaScript API) that they would receive through a Web form. Merchants (or their payment service providers) will still need to do what they ordinarily do with that data.
+
+## What payment apps should a merchant support?
 
 It is not W3C's role to recommend software to merchants. However, we think it is helpful to recast this question as multiple questions:
 
