@@ -92,9 +92,15 @@ Payment Request API defines an algorithm that considers:
 * Whether the payment app supports any of the payment methods accepted by the merchant. The merchant declares which payment methods it supports through a list of payment method identifiers passed through the API.
 * In addition, some payment methods enable merchants and payment apps to describe in more detail the conditions under which they accept or support those payment methods. This "capability" information is also used to determine whether a payment app matches for a given transaction.
 
-## How are matching payment apps displayed to the user?
+## What payment apps should a merchant support?
 
-That depends on the individual browser. Display may vary from browser to browser, from desktop to mobile, and so on.
+It is not W3C's role to recommend software to merchants. However, we think it is helpful to recast this question as multiple questions:
+
+* What payment methods do I want to accept (e.g., card payments, credit transfers, PayPal, Alipay, etc.)?
+  * Merchants make a business decision which payment methods they choose to accept. 
+* What is necessary to support a particular payment app?
+  * For proprietary payment methods, the payment owner determines the software integration requirements. For payment methods that may be implemented by multiple payment apps, there is expected to be no software integration beyond handling the data returned by the payment app through Payment Request API.
+
 ## What payment apps work with this API today?
 
 Because the specifications are still in development, there are not many payment apps today that use the API. We are aware of the following:
@@ -103,6 +109,10 @@ Because the specifications are still in development, there are not many payment 
 * Some browsers are working to support native payment apps such as Alipay, Samsung Pay, PayPal, and others
 
 # Payment App Display and Ordering Questions
+
+## How are matching payment apps displayed to the user?
+
+That depends on the individual browser. Display may vary from browser to browser, from desktop to mobile, and so on.
 
 ## How do merchants know which payment apps the user has?
 
@@ -165,7 +175,7 @@ Other merchants may wish to mix existing buttons with a new button for Payment R
 
 Yes. There are a number of mechanisms available to developers to detect browser support for the API and availability of at least one payment app. This information can be used by the developer to dynamically adjust the checkout page and provide a fallback ("traditional") checkout page for backwards compatibility. For details, see our [developer guide](https://github.com/w3c/payment-request-info/wiki/DeveloperGuides).
 
-# Merchant Questions
+# Backend Questions
 
 ## What does a merchant need to do to accept a particular payment method?
 
@@ -178,15 +188,6 @@ Other payment methods may involve additional software integration, legal agreeme
 ## How does a merchant handle payment response data it receives?
 
 At a high level, the merchant receives the same (or very similar) data through Payment Request API (a JavaScript API) that they would receive through a Web form. Merchants (or their payment service providers) will still need to do what they ordinarily do with that data.
-
-## What payment apps should a merchant support?
-
-It is not W3C's role to recommend software to merchants. However, we think it is helpful to recast this question as multiple questions:
-
-* What payment methods do I want to accept (e.g., card payments, credit transfers, PayPal, Alipay, etc.)?
-  * Merchants make a business decision which payment methods they choose to accept. 
-* What is necessary to support a particular payment app?
-  * For proprietary payment methods, the payment owner determines the software integration requirements. For payment methods that may be implemented by multiple payment apps, there is expected to be no software integration beyond handling the data returned by the payment app through Payment Request API.
 
 # Security Questions
 
