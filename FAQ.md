@@ -33,6 +33,10 @@ In cases where multiple payment apps may service a given payment method (e.g., "
 
 # Payment App Questions
 
+## Is a payment app just a digital wallet?
+
+More or less. Because the phrase "digital wallet" means different things to different people, we chose a different term.
+
 ## How do users get payment apps?
 
 We expect there to be multiple ways to discover and register payment apps, including visiting Web sites ("Web-based payment apps") and downloading payment apps from mobile operating system stores.
