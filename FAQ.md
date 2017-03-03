@@ -7,6 +7,7 @@
 * [Checkout Page Questions](#checkout-page-questions)
 * [Security Questions](#security-questions)
 * [Relationship to Other Standards](#relationship-to-other-standards)
+* [Deployment status questions](#status-questions)
 
 # General Questions
 
@@ -221,3 +222,25 @@ A. @@
 There is mostly no relationship. The Payment Request API facilitates data collection and exchange, but does not specify the shape of the data. Whether merchants receive data through a Web form or through Payment Request API, they still need to transform it on the backend into the messages and formats required by different payment systems. 
 
 W3C's payment method specifications have a slightly closer relationship to ISO 20022 (or other message formats) because they describe the data that flows through the Payment Request API "pipe." W3C is seeking to align the field names in its payment method specifications with those used in other common standards. Please note that strictly speaking it is not required for interoperability because data still needs to be formatted according to the requirements of each payment system. However we do help terminology alignment will make it easier to do so.
+
+# Deployment Status Questions
+
+## Which browsers implement this today?
+
+All major browser vendors are currently implementing the specifications. The specifications are still drafts, and there is not yet interoperability across browsers and across platforms (e.g., mobile and desktop).
+
+## How do I know whether a given browser has implemented Payment Request API?
+
+*@Describe JavaScript feature detection.
+
+## When do you expect broad interoperability?
+
+Interoperability will continue to increase in 2017, especially on mobile. We do not yet have a deep understanding of implementation plans in 2018.
+
+## How interoperable are implementations today?
+
+The specifications are still drafts, and implementations are still changing. However, there are encouraging signs of early interoperability.
+
+## Which merchants use this today?
+
+* @@What information can we provide here?
