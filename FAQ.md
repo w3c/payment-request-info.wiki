@@ -161,6 +161,10 @@ Some merchants may wish to replace a set of existing buttons (for different paym
 
 Other merchants may wish to mix existing buttons with a new button for Payment Request API.
 
+##Can we use the Payment Request API even though it is not yet supported by all browsers?
+
+Yes. There are a number of mechanisms available to developers to detect browser support for the API and availability of at least one payment app. This information can be used by the developer to dynamically adjust the checkout page and provide a fallback ("traditional") checkout page for backwards compatibility. For details, see our [developer guide](https://github.com/w3c/payment-request-info/wiki/DeveloperGuides).
+
 # Merchant Questions
 
 ## What does a merchant need to do to accept a particular payment method?
@@ -206,15 +210,6 @@ There are (at least) two types of user authentication:
 Both of these lie outside the scope of the Payment Request API specification. 
 
 Note: W3C's Web Authentication Working Group is working on new standards for strong authentication on the Web.
-
-# Developer Questions
-
-## How do I built a checkout experience that works even if not all browsers support the API at this time?
-
-## How do I use coupon codes with PR API?
-
-A. @@
-
 
 # Deployment Status Questions
 
