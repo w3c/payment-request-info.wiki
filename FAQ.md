@@ -108,6 +108,14 @@ Only indirectly, through the ordered list of payment methods.
 
 The Web Payments Working Group is also discussing whether to support merchant-supplied payment app preferences that might be taken into account when the browser displays matching payment apps (already registered by the user). However, there is not yet consensus for such a feature.
 
+## How do browsers determine the display order of matching payment apps?
+
+Browsers take into account a variety of information to provide the best user experience. This information will include, for example:
+
+* Merchant's ordering of accepted payment methods
+* Any user preferences that a particular browser supports; different browsers will provide different options to the user.
+* User behavior, such as recently used payment apps.
+
 # Checkout Page Questions
 
 ##How will checkout pages change as a result of this API?
