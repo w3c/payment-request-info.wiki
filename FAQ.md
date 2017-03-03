@@ -184,7 +184,21 @@ Some merchants may wish to replace a set of existing buttons (for different paym
 
 Other merchants may wish to mix existing buttons with a new button for Payment Request API.
 
-##Can we use the Payment Request API even though it is not yet supported by all browsers?
+##How does Payment Request API affect the flow of payment methods I already support?
+
+Today, the flow for users typically involves something like this:
+
+* Scan a list of accepted payment methods (not all of which the user cares about)
+* Choose one and continue
+* For payment methods that involve launching an app or visiting a Web site, send the user to that app or site, then send them back after payment has been completed.
+
+Payment Request API enables an improved flow:
+
+* User pushes a single buy button (no scanning is required)
+* The browser displays the user's payment apps that can be used for the transaction. Browsers are likely to support user preferences so that, for example, a payment app is launched automatically on a given Web site. This would further streamline checkout.
+* For payment methods that involve launching an app or visiting a Web site, send the user to that app or site, then send them back after payment has been completed. The Web Payments Working Group is discussing, however, how we can improve the user experience by creating a stronger sense of "still being in the merchant context" when using an app or Web site to pay. More work needs to be done on this topic.
+
+##Can a checkout page use the Payment Request API even though it is not yet supported by all browsers?
 
 Yes. There are a number of mechanisms available to developers to detect browser support for the API and availability of at least one payment app. This information can be used by the developer to dynamically adjust the checkout page and provide a fallback ("traditional") checkout page for backwards compatibility. For details, see our [developer guide](https://github.com/w3c/payment-request-info/wiki/DeveloperGuides).
 
