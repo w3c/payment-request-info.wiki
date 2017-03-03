@@ -1,6 +1,6 @@
 # Table of Contents
 
-* [[#general-questions|General Questions]]
+* [General Questions](#general-questions)
 
 # General Questions
 
