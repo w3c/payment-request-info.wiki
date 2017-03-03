@@ -26,6 +26,10 @@ Payment Request API enables a user to complete a transaction more easily by reus
 * The browser determines which of the user's "payment apps" it knows about support the merchants accepted payment methods. The browser displays those matching payment apps to the user. If the merchant has asked the browser to help collect a shipping address or other data, the browser presents stored data for user selection (or prompts the user to enter new data).
 * The user selects a payment app to pay. The payment app may involve further user interaction (e.g., to authenticate). Upon completion, the payment app returns data through the API back to the merchant.
 
+##Is Payment Request API just for the Web?
+
+In theory, no. In practice, we expect it to be mostly implemented by browsers and other Web software. 
+
 ##What are the primary benefits of the API?
 
 * Improved user experience in a variety of ways including: less typing, consistency across Web sites, consistency across browsers and operating systems, and new browser features to streamline checkout.
@@ -91,6 +95,10 @@ More or less. Because the phrase "digital wallet" means different things to diff
 ## How do users get payment apps?
 
 We expect there to be multiple ways to discover and register payment apps, including visiting Web sites ("Web-based payment apps") and downloading payment apps from mobile operating system stores.
+
+## Web apps can be either native (mobile) apps or Web apps?
+
+By design, yes. The Web Payments Working Group is working on a specification for how Web applications register to handle payment requests. The Web Payments Working Group is not discussing the integration of native payment apps on proprietary platforms; that is being manged by the owners of those platforms.
 
 ## How do browser know which payment apps the user has?
 
