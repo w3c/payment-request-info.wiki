@@ -49,13 +49,10 @@ Two ways:
 * [Basic Card Payment](https://www.w3.org/TR/payment-method-basic-card/) is in active development by the [Web Payments Working Group](https://www.w3.org/Payments/WG/)
 * W3C is also discussing proposals for two more payment method specifications about Tokenized Card Payments and Credit Transfers. Those are not yet formal deliverables of the Web Payments Working Group
 
-
 ## What payment methods are available today with the API?
 
 * The primary payment method is "basic-card". This is being supported by browsers (acting as payment apps) as well as a number of proprietary payment apps.
 * @@Add more information about proprietary payment methods we know about today.
-
-
 
 # Payment App Questions
 
@@ -72,6 +69,10 @@ We expect there to be multiple ways to discover and register payment apps, inclu
 The Web Payments Working Group is developing a specification that defines how this registration takes place for Web-based payment apps. The goal of the Web Payments Working Group is to establish a single registration mechanism for user agents on any system.
 
 For payment apps built with native (proprietary) technology, the browser or underlying operating system determine the registration mechanism, and it may vary from system to system.
+
+## How do merchants know which payment apps the user has?
+
+In order to protect user privacy, merchants have access to very limited information about the user's environment. Payment Request API does support a limited query mechanism to let the merchant determine whether the user has "anything" that can be used with Payment Request API, but that does not provide information about specific software. This piece of information enables merchants to detect support for the Payment Request API and therefore show a checkout page that uses the API, or else to create a fallback page if the user is not ready to pay with some payment app.
 
 ## What payment apps work with this API today?
 
