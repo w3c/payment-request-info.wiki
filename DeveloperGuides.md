@@ -9,8 +9,14 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 * [Payment Request API in Edge](https://docs.microsoft.com/en-us/microsoft-edge/dev-guide/device/payment-request-api)
 
-## User Experience Patterns
+# Checkout page considerations
 
-## Privacy considerations
+## Managing backwards compatibility 
 
-## Security considerations
+## Adjusting checkout page based on payment app availability
+
+# User Experience Patterns
+
+# Privacy considerations
+
+# Security considerations
