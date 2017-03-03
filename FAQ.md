@@ -255,13 +255,13 @@ All major browser vendors are currently implementing the specifications. The spe
 
 Through standard JavaScript feature detection. For details, see our [developer guide](https://github.com/w3c/payment-request-info/wiki/DeveloperGuides).
 
-## When do you expect broad interoperability?
-
-Interoperability will continue to increase in 2017, especially on mobile. We do not yet have a deep understanding of implementation plans in 2018.
-
 ## How interoperable are implementations today?
 
 The specifications are still drafts, and implementations are still changing. However, there are encouraging signs of early interoperability.
+
+## When do you expect broad interoperability?
+
+Interoperability will continue to increase in 2017, especially on mobile. We do not yet have a deep understanding of implementation plans in 2018.
 
 ## Which merchants use this today?
 
