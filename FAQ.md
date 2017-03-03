@@ -33,6 +33,8 @@ Payment Request API enables a user to complete a transaction more easily by reus
 * Easier development of checkout pages for merchants or their service providers.
 * Improved security. Payment Request API has the potential to reduce opportunities for fraud, and may facilitate the adoption of more secure payment methods.
 
+# Payment Method Questions
+
 ## What is the difference between a Payment Method and a Payment App?
 
 In the Payment Request API ecosystem, we decouple the data required to make a payment from the software used to collect that data and initiate payment processing. 
@@ -49,8 +51,6 @@ In general, multiple payment apps may implement the same payment method. However
 ## What is the significance of the Payment Method / Payment App distinction?
 
 In cases where multiple payment apps may service a given payment method (e.g., "basic card"), the merchant does not have to worry about '''software''' integration. The merchant requests '''data''' through the Payment Request API. The merchant (or their payment service provider) needs to manage that data on the backend, but there is no additional software integration necessary. In the same way, decoupling frees the user to choose their preferred payment app.
-
-# Payment Method Questions
 
 ## Can any payment method be used with the API?
 
