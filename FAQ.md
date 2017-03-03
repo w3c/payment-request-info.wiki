@@ -74,6 +74,13 @@ The Web Payments Working Group is developing a specification that defines how th
 
 For payment apps built with native (proprietary) technology, the browser or underlying operating system determine the registration mechanism, and it may vary from system to system.
 
+## How does the browser determine whether a payment app "matches" for a particular transaction?
+
+Payment Request API defines an algorithm that considers:
+
+* Whether the payment app supports any of the payment methods accepted by the merchant. The merchant declares which payment methods it supports through a list of payment method identifiers passed through the API.
+* In addition, some payment methods enable merchants and payment apps to describe in more detail the conditions under which they accept or support those payment methods. This "capability" information is also used to determine whether a payment app matches for a given transaction.
+
 ## What payment apps work with this API today?
 
 Because the specifications are still in development, there are not many payment apps today that use the API. We are aware of the following:
@@ -81,7 +88,7 @@ Because the specifications are still in development, there are not many payment 
 * A number of browsers implement "basic card" and thus act as payment apps for that payment method.
 * Some browsers are working to support native payment apps such as Alipay, Samsung Pay, PayPal, and others
 
-# Payment App Display Questions
+# Payment App Display and Ordering Questions
 
 ## How do merchants know which payment apps the user has?
 
