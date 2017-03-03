@@ -43,6 +43,13 @@ The Web Payments Working Group is developing a specification that defines how th
 
 For payment apps built with native (proprietary) technology, the browser or underlying operating system determine the registration mechanism, and it may vary from system to system.
 
+## What payment apps work with this API today?
+
+Because the specifications are still in development, there are not many payment apps today that use the API. We are aware of the following:
+
+* A number of browsers implement "basic card" and thus act as payment apps for that payment method.
+* Some browsers are working to support native payment apps such as Alipay, Samsung Pay, PayPal, and others
+
 # Checkout Page Questions
 
 ##How will checkout pages change as a result of this API?
@@ -75,6 +82,13 @@ The answer depends on the payment method.
 For example, if today the merchant collects credit card data through a Web form, the merchant (or payment service provider) will receive the same data through the Payment Request API and will still need to manage it however that is done today. 
 
 Other payment methods may involve additional integration. For example, an organization that owns a proprietary payment method may require software integration beyond what the Payment Request API does. 
+
+## What wallets do I need to support?
+
+It is helpful to break this down into multiple questions:
+
+* What payment methods do I want to accept (e.g., card payments, credit transfers, PayPal, Alipay, etc.)?
+* How do I support payment apps 
 
 # Security Questions
 
