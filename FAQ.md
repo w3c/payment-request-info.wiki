@@ -81,6 +81,9 @@ Payment Request API defines an algorithm that considers:
 * Whether the payment app supports any of the payment methods accepted by the merchant. The merchant declares which payment methods it supports through a list of payment method identifiers passed through the API.
 * In addition, some payment methods enable merchants and payment apps to describe in more detail the conditions under which they accept or support those payment methods. This "capability" information is also used to determine whether a payment app matches for a given transaction.
 
+## How are matching payment apps displayed to the user?
+
+That depends on the individual browser. Display may vary from browser to browser, from desktop to mobile, and so on.
 ## What payment apps work with this API today?
 
 Because the specifications are still in development, there are not many payment apps today that use the API. We are aware of the following:
@@ -97,10 +100,6 @@ In order to protect user privacy, merchants have access to very limited informat
 ## Can merchants recommend payment apps to the user?
 
 Yes, via their Web site, but not through Payment Request API. Until the user has registered a payment app, it is not eligible to appear in the list of matching payment apps for a transaction.
-
-## How are matching payment apps displayed to the user?
-
-That depends on the individual browser. Display may vary from browser to browser, from desktop to mobile, and so on.
 
 ## Can merchants affect the order of matching payment apps displayed to the user?
 
