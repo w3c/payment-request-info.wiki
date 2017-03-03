@@ -68,6 +68,14 @@ Other merchants may wish to mix existing buttons with a new button for Payment R
 
 # Merchant Questions
 
+## What does a merchant need to do to accept a particular payment method?
+
+The answer depends on the payment method. 
+
+For example, if today the merchant collects credit card data through a Web form, the merchant (or payment service provider) will receive the same data through the Payment Request API and will still need to manage it however that is done today. 
+
+Other payment methods may involve additional integration. For example, an organization that owns a proprietary payment method may require software integration beyond what the Payment Request API does. 
+
 # Security Questions
 
 ##Does the API address user authentication?
