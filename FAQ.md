@@ -115,6 +115,18 @@ Browsers take into account a variety of information to provide the best user exp
 * Any user preferences that a particular browser supports; different browsers will provide different options to the user.
 * User behavior, such as recently used payment apps.
 
+## Does Payment Request API give merchants with a way to influence which payment app the user selects?
+
+Not directly. It may be that merchant preferences translate into payment app order changes, which might in turn affect user behavior. But there is no direct influence. 
+
+## Does Payment Request API give payment app providers a way to influence which payment app the user selects?
+
+Not directly. 
+
+## Does Payment Request API give browsers a way to influence which payment app the user selects?
+
+Not directly.
+
 # Checkout Page Questions
 
 ##How will checkout pages change as a result of this API?
