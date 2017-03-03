@@ -14,7 +14,7 @@ Payment Request API enables a user to complete a transaction more easily by reus
 * The browser determines which of the user's "payment apps" it knows about support the merchants accepted payment methods. The browser displays those matching payment apps to the user. If the merchant has asked the browser to help collect a shipping address or other data, the browser presents stored data for user selection (or prompts the user to enter new data).
 * The user selects a payment app to pay. The payment app may involve further user interaction (e.g., to authenticate). Upon completion, the payment app returns data through the API back to the merchant.
 
-# What is the difference between a Payment Method and a Payment App?
+## What is the difference between a Payment Method and a Payment App?
 
 In the Payment Request API ecosystem, we decouple the data required to make a payment from the software used to collect that data and initiate payment processing. 
 
@@ -27,17 +27,17 @@ A payment app is the software that the user uses to pay. A payment app may suppo
 
 In general, multiple payment apps may implement the same payment method. However, there are a important cases where there is only one payment app authorized to support a (proprietary) payment method.
 
-# Why is the significance of the Payment Method / Payment App distinction?
+## What is the significance of the Payment Method / Payment App distinction?
 
 In cases where multiple payment apps may service a given payment method (e.g., "basic card"), the merchant does not have to worry about '''software''' integration. The merchant requests '''data''' through the Payment Request API. The merchant (or their payment service provider) needs to manage that data on the backend, but there is no additional software integration necessary. In the same way, decoupling frees the user to choose their preferred payment app.
 
 # Payment App Questions
 
-# How do users get payment apps?
+## How do users get payment apps?
 
 We expect there to be multiple ways to discover and register payment apps, including visiting Web sites ("Web-based payment apps") and downloading payment apps from mobile operating system stores.
 
-# How do browser know which payment apps the user has?
+## How do browser know which payment apps the user has?
 
 The Web Payments Working Group is developing a specification that defines how this registration takes place for Web-based payment apps. The goal of the Web Payments Working Group is to establish a single registration mechanism for user agents on any system.
 
