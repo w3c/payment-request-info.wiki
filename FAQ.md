@@ -57,7 +57,7 @@ In general, multiple payment apps may implement the same payment method. However
 
 ## What is the significance of the Payment Method / Payment App distinction?
 
-In cases where multiple payment apps may service a given payment method (e.g., "basic card"), the merchant does not have to worry about '''software''' integration. The merchant requests '''data''' through the Payment Request API. The merchant (or their payment service provider) needs to manage that data on the backend, but there is no additional software integration necessary. In the same way, decoupling frees the user to choose their preferred payment app.
+In cases where multiple payment apps may service a given payment method (e.g., "basic card"), the merchant does not have to worry about **software** integration. The merchant requests '''data''' through the Payment Request API. The merchant (or their payment service provider) needs to manage that data on the backend, but there is no additional software integration necessary. In the same way, decoupling frees the user to choose their preferred payment app.
 
 ## Can any payment method be used with the API?
 
