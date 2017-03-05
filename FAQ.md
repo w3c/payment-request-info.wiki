@@ -9,7 +9,7 @@
 * [Checkout Page Questions](#checkout-page-questions)
 * [Backend Questions](#backend-questions)
 * [Security Questions](#security-questions)
-* [Deployment status questions](#status-questions)
+* [Deployment and status questions](#deployment-and-status-questions)
 * [Relationship to Other Standards](#relationship-to-other-standards)
 
 # General Questions
