@@ -259,7 +259,7 @@ Both of these lie outside the scope of the Payment Request API specification.
 
 Note: W3C's Web Authentication Working Group is working on new standards for strong authentication on the Web.
 
-# Deployment Status Questions
+# Deployment and Status Questions
 
 ## Who is participating in this work:
 
