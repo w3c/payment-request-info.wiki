@@ -10,7 +10,7 @@
 * [Backend Questions](#backend-questions)
 * [Security Questions](#security-questions)
 * [Deployment and status questions](#deployment-and-status-questions)
-* [Relationship to Other Standards](#relationship-to-other-standards)
+* [Relationship to Other Standards and Technologies](#relationship-to-other-standards)
 
 # General Questions
 
@@ -296,10 +296,20 @@ Interoperability will continue to increase in 2017, especially on mobile. We do 
 
 In theory, no. In practice, we expect it to be mostly implemented by browsers and other Web software. 
 
-# Relationship to Other Standards
+# Relationship to Other Standards and Technologies
 
 ## What is the relationship to ISO 20022 messages?
 
 There is mostly no relationship. The Payment Request API facilitates data collection and exchange, but does not specify the shape of the data. Whether merchants receive data through a Web form or through Payment Request API, they still need to transform it on the backend into the messages and formats required by different payment systems. 
 
 W3C's payment method specifications have a slightly closer relationship to ISO 20022 (or other message formats) because they describe the data that flows through the Payment Request API "pipe." W3C is seeking to align the field names in its payment method specifications with those used in other common standards. Please note that strictly speaking it is not required for interoperability because data still needs to be formatted according to the requirements of each payment system. However we do help terminology alignment will make it easier to do so.
+
+## What is the relationship to requestAutocomplete?
+
+The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanism](https://www.w3.org/TR/2014/WD-html51-20140617/forms.html#attr-fe-autocomplete) defined in the HTML specification, [was designed to address use cases](http://www.html5rocks.com/en/tutorials/forms/requestautocomplete/) similar to the core part of the Payment Request API. However, along with the fact that rAC has not been adopted by implementers other than Chrome, rAC is limited in a number of ways compared to the Payment Request API:
+
+* rAC is limited to credit card scenarios (and thus only works with form fields)
+* rAC cannot collect a system-level payment mechanism from newer systems like Apple Pay
+* rAC was not designed for integration with financial systems or third party software
+
+The Payment Request API endeavors to address these limitations and offer additional functionality.
