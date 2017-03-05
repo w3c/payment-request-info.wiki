@@ -97,6 +97,15 @@ Yes. Payment Request API supports an ordered list of accepted payment methods. B
 
 Yes; see the draft [Payment Method Manifest specification](https://w3c.github.io/webpayments/proposals/Payment-Manifest-Proposal.html).
 
+## What is necessary to create a payment that works with Payment Request API?
+
+To use a payment method with this API, the following information is be required:
+
+* An identifier for the payment method; see the [Payment Method Identifier specification](http://www.w3.org/TR/payment-method-id/).
+* A description of data provided by the merchant to the payment app ("request data") and the data returned by the payment app to the merchant through the user agent ("response data").
+
+For an example, see the the [Basic Card Payment specification](http://www.w3.org/TR/payment-method-basic-card/) illustrates how to write a specification for a payment method. The Working Group anticipates publishing such specifications for a variety of payment methods, but others may also publish their own payment method specifications.
+
 # General Payment App Questions
 
 ## Is a payment app just a digital wallet?
