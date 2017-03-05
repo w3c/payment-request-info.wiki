@@ -16,6 +16,8 @@
 
 ##What is the purpose of the Payment Request API?
 
+Making purchases on the web, particularly on mobile, can be a frustrating experience. Every web site has its own flow, and most require us to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create and maintain checkout pages that support various payment schemes.
+
 The [Payment Request API](https://www.w3.org/TR/payment-request/) (and supporting specifications) enable merchants to create streamlined checkout experiences. Rather than retyping shipping addresses, contact information, payment credentials, and other information again and again across the Web, users can store and reuse information and more quickly and accurately complete online transactions.
 
 ##In one sentence, how does it work?
@@ -35,6 +37,7 @@ Payment Request API enables a user to complete a transaction more easily by reus
 * Easier development of checkout pages for merchants or their service providers.
 * Improved security. Payment Request API has the potential to reduce opportunities for fraud, and may facilitate the adoption of more secure payment methods.
 * Lower liability. In the past, to create a streamlined user experience, merchants needed to store user payment credentials. This is no longer necessary, which may help reduce some merchant liability.
+* Supports payment method innovation. By lowering the cost of integrating new payment methods, the payments industry can create and adopt new payment methods more easily, for example, to improve security.
 
 ##What are the primary risks of the API?
 
