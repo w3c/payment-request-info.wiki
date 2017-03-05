@@ -84,6 +84,10 @@ Two ways:
 
 Yes. Payment Request API supports an ordered list of accepted payment methods. Browser, in turn, can make use of this information when displaying matching user payment apps.
 
+## Can payment method owners control which payment apps implement their payment methods?
+
+Yes; see the draft [Payment Method Manifest specification](https://w3c.github.io/webpayments/proposals/Payment-Manifest-Proposal.html).
+
 # General Payment App Questions
 
 ## Is a payment app just a digital wallet?
@@ -126,6 +130,10 @@ Because the specifications are still in development, there are not many payment 
 
 * A number of browsers implement "basic card" and thus act as payment apps for that payment method.
 * Some browsers are working to support native payment apps such as Alipay, Samsung Pay, PayPal, and others
+
+##Can payment apps refuse to handle payments from a particular Web site?
+
+Yes. Once selected by the user and launched, payment apps can do many things, including notifying the user that the payment app does not accept payment requests from the site.
 
 # Payment App Display and Ordering Questions
 
@@ -226,11 +234,11 @@ At a high level, the merchant receives the same (or very similar) data through P
 
 ##How does the browser store information securely?
 
-Browsers use a variety of mechanisms to store sensitive user information. For details, please contact the relevant browser vendor. 
+Browsers use a variety of mechanisms to store sensitive user information, including cookies, IndexedDB, local storage, and operating system capabilities. W3C is also developing new related technologies such as Web Authentication and the Credential Management API.
 
 ##How do payment apps store information securely?
 
-That is an implementation detail for each payment app.
+That is an implementation detail for each payment app. Storage on the back-end is entirely up to the payment provider.
 
 ##Does the API include user authentication?
 
