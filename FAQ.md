@@ -251,6 +251,13 @@ At a high level, the merchant receives the same (or very similar) data through P
 
 # Security Questions
 
+## In what way to the Payment Request API increase security?
+
+* Merchants can achieve a streamlined checkout without storing user credentials (since users store their own credentials). This makes merchants less vulnerable to attacks.
+* Payment app selection from native browser chrome should eliminate some malicious behavior that might affect Web pages.
+* Payment Request API should make it easier to bring more secure payment methods to the Web, such as tokenized card payments.
+*  Payment method owners will have standard mechanisms to authorize specific software to implement their payment method, which the browser can verify (namely, a digital signature). 
+
 ##How does the browser store information securely?
 
 Browsers use a variety of mechanisms to store sensitive user information, including cookies, IndexedDB, local storage, and operating system capabilities. W3C is also developing new related technologies such as Web Authentication and the Credential Management API.
