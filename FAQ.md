@@ -342,4 +342,4 @@ The Payment Request API endeavors to address these limitations and offer additio
 
 ## Is there an analysis of the work from a regulatory perspective?
 
-See the [flow analysis for regulators](https://www.w3.org/Payments/IG/wiki/RegulatoryLandscape/FlowAnalysis) in development by the Web Payments Interest Group.
+See the [flow analysis for regulators](https://www.w3.org/Payments/IG/wiki/RegulatoryLandscape/FlowAnalysis) in development by the [Web Payments Interest Group](https://www.w3.org/Payments/IG/).
