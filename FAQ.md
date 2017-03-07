@@ -9,6 +9,7 @@
 * [Checkout Page Questions](#checkout-page-questions)
 * [Backend Questions](#backend-questions)
 * [Security Questions](#security-questions)
+* [Payment Scenario Questions](#payment-scenario-questions)
 * [Deployment and status questions](#deployment-and-status-questions)
 * [Relationship to Other Standards and Technologies](#relationship-to-other-standards)
 
@@ -270,6 +271,12 @@ There are (at least) two types of user authentication:
 Both of these lie outside the scope of the Payment Request API specification. 
 
 Note: W3C's Web Authentication Working Group is working on new standards for strong authentication on the Web.
+
+# Payment Scenario Questions
+
+## Does the API deal with subscriptions?
+
+No, this version of the API does not address subscriptions in any special way. The API may be used to collect credentials that, in conjunction with an out-of-band agreement, can be used for subscriptions.
 
 # Deployment and Status Questions
 
