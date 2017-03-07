@@ -12,6 +12,7 @@
 * [Payment Scenario Questions](#payment-scenario-questions)
 * [Deployment and status questions](#deployment-and-status-questions)
 * [Relationship to Other Standards and Technologies](#relationship-to-other-standards)
+* [Regulatory Questions](#regulatory-questions)
 
 # General Questions
 
@@ -336,3 +337,9 @@ The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanis
 * rAC was not designed for integration with financial systems or third party software
 
 The Payment Request API endeavors to address these limitations and offer additional functionality.
+
+# Regulatory Questions
+
+## Is there an analysis of the work from a regulatory perspective?
+
+See the [flow analysis for regulators](https://www.w3.org/Payments/IG/wiki/RegulatoryLandscape/FlowAnalysis) in development by the Web Payments Interest Group.
