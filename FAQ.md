@@ -3,7 +3,7 @@
 # Table of Contents
 
 * [General Questions](#general-questions)
-* [Payment Method Questions](#payment-method-questions)
+* [General Payment Method Questions](#payment-method-questions)
 * [General Payment App Questions](#general-payment-app-questions)
 * [Payment App Display and Ordering Questions](#payment-app-display-and-ordering-questions)
 * [Checkout Page Questions](#checkout-page-questions)
@@ -50,7 +50,7 @@ Payment Request API enables a user to complete a transaction more easily by reus
 * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment method identifiers and how they are used.
 * [Basic Card Payment](http://www.w3.org/TR/payment-method-basic-card/): This specification describes the data that the merchant receives from a payment app for a basic card payment.
 
-# Payment Method Questions
+# General Payment Method Questions
 
 ## What is the difference between a Payment Method and a Payment App?
 
