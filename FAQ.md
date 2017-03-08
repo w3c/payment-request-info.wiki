@@ -45,7 +45,7 @@ Payment Request API enables a user to complete a transaction more easily by reus
 
 * Payment Request API enables merchants to "hand off" the collection of payment credentials to payment apps. This lowers the burden for merchants to build a checkout experience and the improved user experience is expected to increase conversions. This implies, however, that when they do so, merchants do not control some aspects of the user experience. 
 
-# What are the titles of the specifications?
+## What are the titles of the specifications?
 
 * [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes an API for browsers and other user agents to allow merchants to easily accept payments from different payment methods with minimal integration. User agents facilitate the payment flow between merchant and user.
 * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment method identifiers and how they are used.
