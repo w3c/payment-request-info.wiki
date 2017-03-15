@@ -16,23 +16,23 @@
 
 # General Questions
 
-##What is the purpose of the Payment Request API?
+## What is the purpose of the Payment Request API?
 
 Making purchases on the web, particularly on mobile, can be a frustrating experience. Every web site has its own flow, and most require us to manually type in the same set of information over and over again. Likewise, it is difficult and time consuming for developers to create and maintain checkout pages that support various payment schemes.
 
 The [Payment Request API](https://www.w3.org/TR/payment-request/) (and supporting specifications) enable merchants to create streamlined checkout experiences. Rather than retyping shipping addresses, contact information, payment credentials, and other information again and again across the Web, users can store and reuse information and more quickly and accurately complete online transactions.
 
-##In one sentence, how does it work?
+## In one sentence, how does it work?
 
 Payment Request API enables a user to complete a transaction more easily by reusing information stored in the browser or third party payment apps.
 
-##In a few sentences, how does it work?
+## In a few sentences, how does it work?
 
 * When the user presses a button on a checkout page that is connected to the API, the merchant uses the API to  request payment. The merchant provides information about price, currency, and a list of accepted payment methods. The merchant can also request that the browser create a streamlined user interface to collect shipping address, contact information, and a small number of additional items from the user.
 * The browser determines which of the user's "payment apps" it knows about support the merchants accepted payment methods. The browser displays those matching payment apps to the user. If the merchant has asked the browser to help collect a shipping address or other data, the browser presents stored data for user selection (or prompts the user to enter new data).
 * The user selects a payment app to pay. The payment app may involve further user interaction (e.g., to authenticate). Upon completion, the payment app returns data through the API back to the merchant.
 
-##What are the primary benefits of the API?
+## What are the primary benefits of the API?
 
 * Improved user experience in a variety of ways including: less typing, consistency across Web sites, consistency across browsers and operating systems, and new browser features to streamline checkout.
 * Increased conversion (that is: lower cart abandonment). While we do not yet have significant data to confirm this expectation, Google has reported that autocomplete alone can increase conversions by 25; this API intends to improve on autocomplete.
@@ -41,7 +41,7 @@ Payment Request API enables a user to complete a transaction more easily by reus
 * Lower liability. In the past, to create a streamlined user experience, merchants needed to store user payment credentials. This is no longer necessary, which may help reduce some merchant liability.
 * Supports payment method innovation. By lowering the cost of integrating new payment methods, the payments industry can create and adopt new payment methods more easily, for example, to improve security.
 
-##What are the primary risks of the API?
+## What are the primary risks of the API?
 
 * Payment Request API enables merchants to "hand off" the collection of payment credentials to payment apps. This lowers the burden for merchants to build a checkout experience and the improved user experience is expected to increase conversions. This implies, however, that when they do so, merchants do not control some aspects of the user experience. 
 
