@@ -253,7 +253,7 @@ At a high level, the merchant receives the same (or very similar) data through P
 # Security Questions
 
 See also:
-* [How does Payment Request API affect PCI/DSS compliance?](#how-does-payment-request-api-affect-pci/dss-compliance?)
+* [How does Payment Request API affect PCI/DSS compliance?](#how-does-payment-request-api-affect-pcidss-compliance)?
 
 ## In what way to the Payment Request API increase security?
 
