@@ -322,11 +322,9 @@ In theory, no. In practice, we expect it to be mostly implemented by browsers an
 
 # Relationship to Other Standards and Technologies
 
-## What is the relationship to ISO 20022 messages?
+## Can I use Payment Request API with iframes?
 
-There is mostly no relationship. The Payment Request API facilitates data collection and exchange, but does not specify the shape of the data. Whether merchants receive data through a Web form or through Payment Request API, they still need to transform it on the backend into the messages and formats required by different payment systems. 
-
-W3C's payment method specifications have a slightly closer relationship to ISO 20022 (or other message formats) because they describe the data that flows through the Payment Request API "pipe." W3C is seeking to align the field names in its payment method specifications with those used in other common standards. Please note that strictly speaking it is not required for interoperability because data still needs to be formatted according to the requirements of each payment system. However we do help terminology alignment will make it easier to do so.
+Yes, see [section 17 of the specification](https://www.w3.org/TR/payment-request/#paymentrequest-and-iframe-elements).
 
 ## What is the relationship to requestAutocomplete?
 
@@ -338,11 +336,17 @@ The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanis
 
 The Payment Request API endeavors to address these limitations and offer additional functionality.
 
+## What is the relationship to ISO 20022 messages?
+
+There is mostly no relationship. The Payment Request API facilitates data collection and exchange, but does not specify the shape of the data. Whether merchants receive data through a Web form or through Payment Request API, they still need to transform it on the backend into the messages and formats required by different payment systems. 
+
+W3C's payment method specifications have a slightly closer relationship to ISO 20022 (or other message formats) because they describe the data that flows through the Payment Request API "pipe." W3C is seeking to align the field names in its payment method specifications with those used in other common standards. Please note that strictly speaking it is not required for interoperability because data still needs to be formatted according to the requirements of each payment system. However we do help terminology alignment will make it easier to do so.
+
 # Rules and Regulations Questions
 
 ## How does Payment Request API affect PCI/DSS compliance?
 
-If the merchant accepts card payments, then the Payment Request API is in scope for PCI/DSS.  W3C and PCI are in conversation to understand any potential impact of Payment Request API on PCI/DSS compliance. For relevant PCI/DSS good practice, see [PCI FAQ 1292](https://pcissc.secure.force.com/faq/articles/Frequently_Asked_Question/Why-is-there-a-different-approach-for-Direct-Post-implementations-than-for-iFrame-and-URL-redirect-what-are-the-technical-differences-and-how-do-they-impact-the-security-of-e-commerce-transactions).
+If the merchant accepts card payments, then the Payment Request API is in scope for PCI/DSS.  W3C and PCI are in conversation to understand any potential impact of Payment Request API on PCI/DSS compliance. For relevant PCI/DSS good practice (e.g., if using Payment Request API from within an iframe), see [PCI FAQ 1292](https://pcissc.secure.force.com/faq/articles/Frequently_Asked_Question/Why-is-there-a-different-approach-for-Direct-Post-implementations-than-for-iFrame-and-URL-redirect-what-are-the-technical-differences-and-how-do-they-impact-the-security-of-e-commerce-transactions).
 
 ## If a merchant develops a payment app that handles card payments what are the merchant’s obligations regarding PCI DSS and PA-DSS for that payment app?
 
