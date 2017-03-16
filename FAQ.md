@@ -12,7 +12,7 @@
 * [Payment Scenario Questions](#payment-scenario-questions)
 * [Deployment and status questions](#deployment-and-status-questions)
 * [Relationship to Other Standards and Technologies](#relationship-to-other-standards)
-* [Regulatory Questions](#regulatory-questions)
+* [Rules and Regulations Questions](#rules-and-regulations-questions)
 
 # General Questions
 
@@ -338,7 +338,15 @@ The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanis
 
 The Payment Request API endeavors to address these limitations and offer additional functionality.
 
-# Regulatory Questions
+# Rules and Regulations Questions
+
+## How does Payment Request API affect PCI/DSS compliance?
+
+If the merchant accepts card payments, then the Payment Request API is in scope for PCI/DSS.  W3C and PCI are in conversation to understand any potential impact of Payment Request API on PCI/DSS compliance. For relevant PCI/DSS good practice, see [PCI FAQ 1292](https://pcissc.secure.force.com/faq/articles/Frequently_Asked_Question/Why-is-there-a-different-approach-for-Direct-Post-implementations-than-for-iFrame-and-URL-redirect-what-are-the-technical-differences-and-how-do-they-impact-the-security-of-e-commerce-transactions).
+
+## If a merchant develops a payment app that handles card payments what are the merchant’s obligations regarding PCI DSS and PA-DSS for that payment app?
+
+See [PCI FAQ 1283](https://pcissc.secure.force.com/faq/articles/Frequently_Asked_Question/If-a-merchant-develops-an-application-that-runs-on-a-consumer-s-device-e-g-smartphone-tablet-or-laptop-that-is-used-to-accept-payment-card-data-what-are-the-merchant-s-obligations-regarding-PCI-DSS-and-PA-DSS-for-that-application).
 
 ## Is there an analysis of the work from a regulatory perspective?
 
