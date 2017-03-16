@@ -252,6 +252,9 @@ At a high level, the merchant receives the same (or very similar) data through P
 
 # Security Questions
 
+See also:
+* [How does Payment Request API affect PCI/DSS compliance?](#how-does-payment-request-api-affect-pci/dss-compliance?)
+
 ## In what way to the Payment Request API increase security?
 
 * Merchants can achieve a streamlined checkout without storing user credentials (since users store their own credentials). This makes merchants less vulnerable to attacks.
