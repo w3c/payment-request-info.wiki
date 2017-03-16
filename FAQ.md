@@ -151,7 +151,7 @@ Because the specifications are still in development, there are not many payment 
 * A number of browsers implement "basic card" and thus act as payment apps for that payment method.
 * Some browsers are working to support native payment apps such as Alipay, Samsung Pay, PayPal, and others
 
-##Can payment apps refuse to handle payments from a particular Web site?
+## Can payment apps refuse to handle payments from a particular Web site?
 
 Yes. Once selected by the user and launched, payment apps can do many things, including notifying the user that the payment app does not accept payment requests from the site.
 
@@ -197,20 +197,20 @@ Not directly.
 
 # Checkout Page Questions
 
-##How will checkout pages change as a result of this API?
+## How will checkout pages change as a result of this API?
 
 Merchants can simplify checkout pages in several ways, including:
 
 * They will not need to use the checkout page to collect shipping and other common data; the browser can provide that more quickly if the user has already stored it.
 * They will not need to ask users to pick a payment method. Instead, they can provide a single button that causes the browser to display relevant payment apps.
 
-##What does the button look like that merchants will use with this API?
+## What does the button look like that merchants will use with this API?
 
 There is no requirement to use a particular button; the API may be used one or more times on a checkout page with different payment methods and different buttons.
 
 W3C may provide a recognizable button so that on sites across the Web, users can predict the user experience they will have when they choose that button.
 
-##What is the impact on other buttons one typically sees on a checkout page?
+## What is the impact on other buttons one typically sees on a checkout page?
 
 Merchants have the flexibility to use the API in a number of ways. 
 
@@ -218,7 +218,7 @@ Some merchants may wish to replace a set of existing buttons (for different paym
 
 Other merchants may wish to mix existing buttons with a new button for Payment Request API.
 
-##How does Payment Request API affect the flow of payment methods I already support?
+## How does Payment Request API affect the flow of payment methods I already support?
 
 Today, the flow for users typically involves something like this:
 
@@ -232,7 +232,7 @@ Payment Request API enables an improved flow:
 * The browser displays the user's payment apps that can be used for the transaction. Browsers are likely to support user preferences so that, for example, a payment app is launched automatically on a given Web site. This would further streamline checkout.
 * For payment methods that involve launching an app or visiting a Web site, send the user to that app or site, then send them back after payment has been completed. The Web Payments Working Group is discussing, however, how we can improve the user experience by creating a stronger sense of "still being in the merchant context" when using an app or Web site to pay. More work needs to be done on this topic.
 
-##Can a checkout page use the Payment Request API even though it is not yet supported by all browsers?
+## Can a checkout page use the Payment Request API even though it is not yet supported by all browsers?
 
 Yes. There are a number of mechanisms available to developers to detect browser support for the API and availability of at least one payment app. This information can be used by the developer to dynamically adjust the checkout page and provide a fallback ("traditional") checkout page for backwards compatibility. For details, see our [developer guide](https://github.com/w3c/payment-request-info/wiki/DeveloperGuides).
 
@@ -259,15 +259,15 @@ At a high level, the merchant receives the same (or very similar) data through P
 * Payment Request API should make it easier to bring more secure payment methods to the Web, such as tokenized card payments.
 *  Payment method owners will have standard mechanisms to authorize specific software to implement their payment method, which the browser can verify (namely, a digital signature). 
 
-##How does the browser store information securely?
+## How does the browser store information securely?
 
 Browsers use a variety of mechanisms to store sensitive user information, including cookies, IndexedDB, local storage, and operating system capabilities. W3C is also developing new related technologies such as Web Authentication and the Credential Management API.
 
-##How do payment apps store information securely?
+## How do payment apps store information securely?
 
 That is an implementation detail for each payment app. Storage on the back-end is entirely up to the payment provider.
 
-##Does the API include user authentication?
+## Does the API include user authentication?
 
 No. 
 
@@ -316,7 +316,7 @@ Interoperability will continue to increase in 2017, especially on mobile. We do 
 
 * The Web Payments Working Group [charter](https://www.w3.org/Payments/WG/charter-201510.html) sets an expectation that Payment Request API will become a W3C Recommendation by the end of 2017. That will depend in part on the extent of interoperable implementations.  
 
-##Is Payment Request API just for the Web?
+## Is Payment Request API just for the Web?
 
 In theory, no. In practice, we expect it to be mostly implemented by browsers and other Web software. 
 
