@@ -11,7 +11,7 @@
 * [Security Questions](#security-questions)
 * [Payment Scenario Questions](#payment-scenario-questions)
 * [Deployment and status questions](#deployment-and-status-questions)
-* [Relationship to Other Standards and Technologies](#relationship-to-other-standards)
+* [Relationship to Other Standards and Technologies](#relationship-to-other-standards-and-technologies)
 * [Rules and Regulations Questions](#rules-and-regulations-questions)
 
 # General Questions
