@@ -77,6 +77,8 @@ The Web Payments Working Group is working on a mechanism to enable Web sites to 
 * [Payment Method Identifiers](http://www.w3.org/TR/payment-method-id/): This document defines payment method identifiers and how they are used.
 * [Basic Card Payment](http://www.w3.org/TR/payment-method-basic-card/): This specification describes the data that the merchant receives from a payment app for a basic card payment.
 
+The Web Payments Working Group is working on [additional specifications](https://github.com/w3c/webpayments/wiki) for payment apps and other payment methods.
+
 # General Payment Method Questions
 
 ## What is the difference between a Payment Method and a Payment App?
