@@ -45,6 +45,30 @@ Payment Request API enables a user to complete a transaction more easily by reus
 
 * Payment Request API enables merchants to "hand off" the collection of payment credentials to payment apps. This lowers the burden for merchants to build a checkout experience and the improved user experience is expected to increase conversions. This implies, however, that when they do so, merchants do not control some aspects of the user experience. 
 
+## What does a merchant need to do to use the API?
+
+At a high level, the API affects the front end (checkout), not back end. Therefore, merchant's should not have to make changes to backend processing of various payment methods. 
+
+Whoever provides the merchant's checkout page will replace Web forms with calls to the Payment Request API. The page designer has an opportunity to simplify the checkout experience; see [checkout page questions](##checkout-page-questions) below. Data received through the API is handled the same way it is today (e.g., to process a card payment).
+
+## What does a user need to do to use the API?
+
+Users benefit from reusing credentials (such as payment information, shipping address, and contact information) that they have agreed to store in their browser or payment apps. This implies that users need:
+
+* A browser or other user agent that implements payment request API; see the [deployment and status questions](#deployment-and-status-questions)
+* For payment methods other than basic card, the user will need one or more payment apps; see [general payment app questions](#general-payment-app-questions)
+* The user will then store credentials in their browser or other payment apps
+
+Then, when visiting a Web site that leverages payment request API, users will have an opportunity to take advantage of the streamlined reuse of stored credentials.
+
+## What does a payment app provider need to do to use the API?
+
+At a high level, a payment app needs to register with a browser to declare which payment method(s) it supports. 
+
+Native mobile payment apps register and communicate with browsers through platform-specific mechanisms that are out of scope for W3C.
+
+The Web Payments Working Group is working on a mechanism to enable Web sites to register to handle payments on the user's behalf; this is work in progress.
+
 ## What are the titles of the specifications?
 
 * [Payment Request API](http://www.w3.org/TR/payment-request/): This specification describes an API for browsers and other user agents to allow merchants to easily accept payments from different payment methods with minimal integration. User agents facilitate the payment flow between merchant and user.
@@ -196,6 +220,8 @@ Not directly.
 Not directly.
 
 # Checkout Page Questions
+
+See also [security questions](#security-questions) as they relate to checkout pages.
 
 ## How will checkout pages change as a result of this API?
 
