@@ -379,7 +379,7 @@ W3C's payment method specifications have a slightly closer relationship to ISO 2
 
 ## How does Payment Request API affect PCI/DSS compliance?
 
-If the merchant accepts card payments, then the Payment Request API is in scope for PCI/DSS.  W3C and PCI are in conversation to understand any potential impact of Payment Request API on PCI/DSS compliance. For relevant PCI/DSS good practice (e.g., if using Payment Request API from within an iframe), see [PCI FAQ 1292](https://pcissc.secure.force.com/faq/articles/Frequently_Asked_Question/Why-is-there-a-different-approach-for-Direct-Post-implementations-than-for-iFrame-and-URL-redirect-what-are-the-technical-differences-and-how-do-they-impact-the-security-of-e-commerce-transactions).
+If the merchant accepts (non-tokenized) card payments, then the Payment Request API is in scope for PCI/DSS.  W3C and PCI are in conversation to understand any potential impact of Payment Request API on PCI/DSS compliance. For relevant PCI/DSS good practice (e.g., if using Payment Request API from within an iframe), see [PCI FAQ 1292](https://pcissc.secure.force.com/faq/articles/Frequently_Asked_Question/Why-is-there-a-different-approach-for-Direct-Post-implementations-than-for-iFrame-and-URL-redirect-what-are-the-technical-differences-and-how-do-they-impact-the-security-of-e-commerce-transactions).
 
 ## If a merchant develops a payment app that handles card payments what are the merchant’s obligations regarding PCI DSS and PA-DSS for that payment app?
 
