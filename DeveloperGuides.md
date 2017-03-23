@@ -15,6 +15,10 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 ## Adjusting checkout page based on payment app availability
 
+## Label presentation
+
+* See discussion from 23 March 2017
+
 ## Coupon codes
 
 # User Experience Patterns
