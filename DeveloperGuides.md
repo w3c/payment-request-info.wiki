@@ -18,6 +18,7 @@ This is a list of developer guides for using Payment Request API. See also [Code
 ## Label presentation
 
 * See discussion from 23 March 2017
+* E.g., use OS guidelines
 
 ## Coupon codes
 
