@@ -9,6 +9,10 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 * [Payment Request API in Edge](https://docs.microsoft.com/en-us/microsoft-edge/dev-guide/device/payment-request-api)
 
+## Mozilla
+
+* [MDN Payment Request API](https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API)
+
 # Checkout page considerations
 
 ## Managing backwards compatibility 
