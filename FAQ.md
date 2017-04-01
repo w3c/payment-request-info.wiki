@@ -369,7 +369,7 @@ The `requestAutocomplete()` method (_aka_ rAC), a part of the [autofill mechanis
 
 The Payment Request API endeavors to address these limitations and offer additional functionality.
 
-## How will Payment Request API work with 3D Secure?
+## How will Payment Request API work with 3D Secure v1?
 
 The merchant/processor submits the card details for processing, whether they were collected via Payment Request API or a Web form. In either case, if the subsequent response is a redirect then the user will be redirected.
 
