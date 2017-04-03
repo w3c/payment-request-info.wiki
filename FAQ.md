@@ -313,6 +313,10 @@ Both of these lie outside the scope of the Payment Request API specification.
 
 Note: W3C's Web Authentication Working Group is working on new standards for strong authentication on the Web.
 
+## Is Payment Request API called in a Secure Context?
+
+Yes (as indicated by the WebIDL in the specification).
+
 # Payment Scenario Questions
 
 ## Does the API deal with subscriptions?
