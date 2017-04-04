@@ -315,7 +315,7 @@ Note: W3C's Web Authentication Working Group is working on new standards for str
 
 ## Is Payment Request API called in a Secure Context?
 
-Yes (as indicated by the WebIDL in the specification).
+Yes, as indicated by the WebIDL in the specification. See [more on definition of Secure Context](https://heycam.github.io/webidl/#SecureContext).
 
 # Payment Scenario Questions
 
