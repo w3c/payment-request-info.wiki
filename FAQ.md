@@ -121,7 +121,7 @@ Two ways:
 
 ## Can merchants express preferences for payment methods?
 
-Yes. Payment Request API supports an ordered list of accepted payment methods. Browser, in turn, can make use of this information when displaying matching user payment apps.
+They can, although the specifications are silent on how that information is handled.
 
 ## Can payment method owners control which payment apps implement their payment methods?
 
@@ -199,21 +199,18 @@ Yes, via their Web site, but not through Payment Request API. Until the user has
 
 ## Can merchants affect the order of matching payment apps displayed to the user?
 
-Only indirectly, through the ordered list of payment methods.
-
-The Web Payments Working Group is also discussing whether to support merchant-supplied payment app preferences that might be taken into account when the browser displays matching payment apps (already registered by the user). However, there is not yet consensus for such a feature.
+No.
 
 ## How do browsers determine the display order of matching payment apps?
 
 Browsers take into account a variety of information to provide the best user experience. This information will include, for example:
 
-* Merchant's ordering of accepted payment methods
 * Any user preferences that a particular browser supports; different browsers will provide different options to the user.
 * User behavior, such as recently used payment apps.
 
 ## Does Payment Request API give merchants with a way to influence which payment app the user selects?
 
-Not directly. It may be that merchant preferences translate into payment app order changes, which might in turn affect user behavior. But there is no direct influence. 
+No.
 
 ## Does Payment Request API give payment app providers a way to influence which payment app the user selects?
 
