@@ -13,6 +13,10 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 * [MDN Payment Request API](https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API)
 
+## Samsung
+
+* [How to take payments on the web with the Payment Request API](https://medium.com/samsung-internet-dev/how-to-take-payments-on-the-web-with-the-payment-request-api-a523f6fc7c1f)
+
 # Checkout page considerations
 
 ## Managing backwards compatibility 
