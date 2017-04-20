@@ -384,6 +384,14 @@ W3C's payment method specifications have a slightly closer relationship to ISO 2
 
 # Rules and Regulations Questions
 
+## What is the impact of the APIs on Merchant-side storage of payment credentials?
+
+Because [Basic Card Payment](https://www.w3.org/TR/payment-method-basic-card/) method user-side storage of card information, this reduces the friction that motivated merchant-side storage, thus freeing merchants from the risk and liability associated with unauthorized access to stored information.
+
+Additionally, web sites that use the Payment Request API for each transaction avoid the friction that can result when users update their credit card numbers and/or expiration dates. From a user’s perspective, this avoids the hassle of having to update a large number of merchant web sites any time they are issued a new card.
+
+Furthermore, enabling the user agent to determine user authentication information relieves the merchant of the duty of ensuring time-local and sufficiently strong authentication.  Additionally, browsers and other payment apps can make use of local affordances such as biometrics and hardware tokens to authenticate users in ways that can be more convenient, more secure, and create less friction for many users and sites.
+
 ## How does Payment Request API affect PCI/DSS compliance?
 
 If the merchant accepts (non-tokenized) card payments, then the Payment Request API is in scope for PCI/DSS.  W3C and PCI are in conversation to understand any potential impact of Payment Request API on PCI/DSS compliance. For relevant PCI/DSS good practice (e.g., if using Payment Request API from within an iframe), see [PCI FAQ 1292](https://pcissc.secure.force.com/faq/articles/Frequently_Asked_Question/Why-is-there-a-different-approach-for-Direct-Post-implementations-than-for-iFrame-and-URL-redirect-what-are-the-technical-differences-and-how-do-they-impact-the-security-of-e-commerce-transactions).
