@@ -386,7 +386,7 @@ W3C's payment method specifications have a slightly closer relationship to ISO 2
 
 ## What is the impact of the APIs on Merchant-side storage of payment credentials?
 
-Because [Basic Card Payment](https://www.w3.org/TR/payment-method-basic-card/) method fosters user-side storage of card information, this reduces the friction that motivated merchant-side storage, thus freeing merchants from the risk and liability associated with unauthorized access to stored information.
+Because [Basic Card Payment](https://www.w3.org/TR/payment-method-basic-card/) method fosters user-side storage of card information, this can reduce the friction that motivated merchant-side storage, thus freeing merchants from the risk and liability associated with unauthorized access to stored information.
 
 Additionally, web sites that use the Payment Request API for each transaction avoid the friction that can result when users update their credit card numbers and/or expiration dates. From a user’s perspective, this avoids the hassle of having to update a large number of merchant web sites any time they are issued a new card.
 
