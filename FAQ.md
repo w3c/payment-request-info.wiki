@@ -3,7 +3,7 @@
 # Table of Contents
 
 * [General Questions](#general-questions)
-* [General Payment Method Questions](#payment-method-questions)
+* [General Payment Method Questions](#general-payment-method-questions)
 * [General Payment App Questions](#general-payment-app-questions)
 * [Payment App Display and Ordering Questions](#payment-app-display-and-ordering-questions)
 * [Checkout Page Questions](#checkout-page-questions)
