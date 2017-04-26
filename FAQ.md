@@ -125,7 +125,7 @@ They can, although the specifications are silent on how that information is hand
 
 ## Can payment method owners control which payment apps implement their payment methods?
 
-Yes; see the draft [Payment Method Manifest specification](https://w3c.github.io/webpayments/proposals/Payment-Manifest-Proposal.html).
+Yes; see the draft [Payment Method Manifest specification](https://w3c.github.io/payment-method-manifest/).
 
 ## What is necessary to create a payment that works with Payment Request API?
 
