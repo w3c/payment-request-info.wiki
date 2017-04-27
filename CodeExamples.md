@@ -2,7 +2,7 @@
 
 If the user's browser supports PaymentRequest, the merchant page updates the checkout button to use PaymentRequest instead of using legacy web forms.
 
-<pre>
+```javascript
 const checkoutButton = document.getElementById('checkout-button');
 if (window.PaymentRequest) {
   let request = new PaymentRequest(buildSupportedPaymentMethodNames(),
@@ -22,13 +22,13 @@ if (window.PaymentRequest) {
         buildShoppingCartDetails());
   });
 }
-</pre>
+```
 
 # Customize the Payment Request Button Depending on Whether User Can Make Payments
 
 Depending on whether the user can make a fast payment or needs to add payment credentials first, the title of the checkout button changes between "Fast Checkout with W3C" and "Setup W3C Checkout". In both cases, the checkout button calls PaymentRequest.show().
 
-<pre>
+```javascript
 const checkoutButton = document.getElementById('checkout-button');
 checkoutButton.innerText = "Loading...";
 if (window.PaymentRequest) {
@@ -47,13 +47,13 @@ if (window.PaymentRequest) {
     checkoutButton.innerText = "Checkout with W3C";
   });
 }
-</pre>
+```
 
 # Recommend a Payment App when User Has No Apps
 
 If you select to pay with TommyPay on this merchant page, it tries to call PaymentRequest.show(), while intercepting the NOT_SUPPORTED_ERR exception. If this payment method is not supported, it redirects to the signup page for TommyPay. This code looks something like this:
 
-<pre>
+```javascript
 request.show()
 .then(function(paymentResponse) {
     // handle successful payment
@@ -66,7 +66,7 @@ request.show()
             encodeURI(window.location.href);
     }
 });
-</pre>
+```
 
 Since we pass the url to the current page as redirect_url to the signup page, the signup page is able to redirect back to the merchant upon successful signup, so that the checkout process can continue seamlessly.
 
