@@ -1,10 +1,45 @@
 # Feature Detect Support for Payment Request API
 
-* Show feature detection
+If the user's browser supports PaymentRequest, the merchant page updates the checkout button to use PaymentRequest instead of using legacy web forms.
 
-# Show a Payment Request Button Only if User Can Make Payments
+<pre>
+const checkoutButton = document.getElementById('checkout-button');
+if (window.PaymentRequest) {
+  let request = new PaymentRequest(buildSupportedPaymentMethodNames(), buildShoppingCartDetails());
+  checkoutButton.addEventListener('click', function() {
+    request.show().then(function(paymentResponse) {
+      // Handle successful payment
+    }).catch(function(error) {
+      // Handle cancelled or failed payment. For example, redirect to the legacy web form checkout:
+      window.location.href = '/legacy-web-form-checkout';
+    });
+    // Every click on the checkout button should use a new instance of PaymentRequest object, because PaymentRequest.show() can be called only once per instance.
+    request = new PaymentRequest(buildSupportedPaymentMethodNames(), buildShoppingCartDetails());
+  });
+}
+</pre>
 
-* Write up example showing use of canMakePayment().
+# Customize the Payment Request Button Depending on Whether User Can Make Payments
+
+Depending on whether the user can make a fast payment or needs to add payment credentials first, the title of the checkout button changes between "Fast Checkout with W3C" and "Setup W3C Checkout". In both cases, the checkout button calls PaymentRequest.show().
+
+<pre>
+const checkoutButton = document.getElementById('checkout-button');
+checkoutButton.innerText = "Loading...";
+if (window.PaymentRequest) {
+  let request = new PaymentRequest(buildSupportedPaymentMethodNames(), buildShoppingCartDetails());
+  request.canMakePayment().then(function(canMakeAFastPayment) {
+    if (canMakeAFastPayment) {
+      checkoutButton.innerText = "Fast Checkout with W3C";
+    } else {
+      checkoutButton.innerText = "Setup W3C Checkout";
+    }
+  }).catch(function(error) {
+    // The user may have turned off the querying functionality in their privacy settings. The website does not know whether they can make a fast payment, so pick a generic title.
+    checkoutButton.innerText = "Checkout with W3C";
+  });
+}
+</pre>
 
 # Recommend a Payment App when User Has No Apps
 
