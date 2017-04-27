@@ -5,16 +5,21 @@ If the user's browser supports PaymentRequest, the merchant page updates the che
 <pre>
 const checkoutButton = document.getElementById('checkout-button');
 if (window.PaymentRequest) {
-  let request = new PaymentRequest(buildSupportedPaymentMethodNames(), buildShoppingCartDetails());
+  let request = new PaymentRequest(buildSupportedPaymentMethodNames(),
+      buildShoppingCartDetails());
   checkoutButton.addEventListener('click', function() {
     request.show().then(function(paymentResponse) {
       // Handle successful payment
     }).catch(function(error) {
-      // Handle cancelled or failed payment. For example, redirect to the legacy web form checkout:
+      // Handle cancelled or failed payment. For example, redirect to
+      // the legacy web form checkout:
       window.location.href = '/legacy-web-form-checkout';
     });
-    // Every click on the checkout button should use a new instance of PaymentRequest object, because PaymentRequest.show() can be called only once per instance.
-    request = new PaymentRequest(buildSupportedPaymentMethodNames(), buildShoppingCartDetails());
+    // Every click on the checkout button should use a new instance of
+    // PaymentRequest object, because PaymentRequest.show() can be
+    // called only once per instance.
+    request = new PaymentRequest(buildSupportedPaymentMethodNames(),
+        buildShoppingCartDetails());
   });
 }
 </pre>
@@ -27,7 +32,8 @@ Depending on whether the user can make a fast payment or needs to add payment cr
 const checkoutButton = document.getElementById('checkout-button');
 checkoutButton.innerText = "Loading...";
 if (window.PaymentRequest) {
-  let request = new PaymentRequest(buildSupportedPaymentMethodNames(), buildShoppingCartDetails());
+  let request = new PaymentRequest(buildSupportedPaymentMethodNames(),
+      buildShoppingCartDetails());
   request.canMakePayment().then(function(canMakeAFastPayment) {
     if (canMakeAFastPayment) {
       checkoutButton.innerText = "Fast Checkout with W3C";
@@ -35,7 +41,9 @@ if (window.PaymentRequest) {
       checkoutButton.innerText = "Setup W3C Checkout";
     }
   }).catch(function(error) {
-    // The user may have turned off the querying functionality in their privacy settings. The website does not know whether they can make a fast payment, so pick a generic title.
+    // The user may have turned off the querying functionality in their
+    // privacy settings. The website does not know whether they can make
+    // a fast payment, so pick a generic title.
     checkoutButton.innerText = "Checkout with W3C";
   });
 }
