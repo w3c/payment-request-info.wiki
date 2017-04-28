@@ -70,7 +70,7 @@ request.show()
 
 Since we pass the url to the current page as redirect_url to the signup page, the signup page is able to redirect back to the merchant upon successful signup, so that the checkout process can continue seamlessly.
 
-# Check 
+# Check Whether User Can Make Payment Before All Prices Are Known
 
 If the checkout flow needs to know whether `PaymentRequest.canMakePayment()` will return true even before all line items and their prices are know, then you can instantiate `PaymentRequest` with dummy data and pre-query `.canMakePayment()`. If you call `.canMakePayment()` multiple times, keep in mind that the first parameter to the `PaymentRequest` constructor should contain the same method names and data.
 
