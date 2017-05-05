@@ -314,6 +314,13 @@ Note: W3C's Web Authentication Working Group is working on new standards for str
 
 Yes, as indicated by the WebIDL in the specification. See [more on definition of Secure Context](https://heycam.github.io/webidl/#SecureContext).
 
+## For push payment methods, how does the merchant know the payment response has not been tampered with?
+
+That will depend on the payment method. We imagine different scenarios:
+
+* The merchant and payment service provider can communicate authoritative information out of band.
+* Some payment methods may support digitally signing part of the Payment Request API response.
+
 # Payment Scenario Questions
 
 ## Does the API address subscriptions directly?
@@ -327,13 +334,6 @@ That will depend on the payment method. We imagine different scenarios:
 * In some cases (e.g., real-time payments), the merchant can check its account.
 * The merchant and payment service provider can communicate authoritative payment status out of band.
 * Some payment methods may support digitally signing status information in the Payment Request API response.
-
-## For push payment methods, how does the merchant know the payment response has not been tampered with?
-
-That will depend on the payment method. We imagine different scenarios:
-
-* The merchant and payment service provider can communicate authoritative information out of band.
-* Some payment methods may support digitally signing part of the Payment Request API response.
 
 # Deployment and Status Questions
 
