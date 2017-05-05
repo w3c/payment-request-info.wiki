@@ -325,8 +325,15 @@ No, this version of the API does not address subscriptions directly. The API may
 That will depend on the payment method. We imagine different scenarios:
 
 * In some cases (e.g., real-time payments), the merchant can check its account.
-* The merchant and payment service provider will communicate authoritative payment status out of band.
+* The merchant and payment service provider can communicate authoritative payment status out of band.
 * Some payment methods may support digitally signing status information in the Payment Request API response.
+
+## For push payment methods, how does the merchant know the payment response has not been tampered with?
+
+That will depend on the payment method. We imagine different scenarios:
+
+* The merchant and payment service provider can communicate authoritative information out of band.
+* Some payment methods may support digitally signing part of the Payment Request API response.
 
 # Deployment and Status Questions
 
