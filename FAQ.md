@@ -320,6 +320,14 @@ Yes, as indicated by the WebIDL in the specification. See [more on definition of
 
 No, this version of the API does not address subscriptions directly. The API may be used to collect credentials that, in conjunction with an out-of-band agreement, can be used for subscriptions.
 
+## For push payment methods, how does a merchant know when it has been paid?
+
+That will depend on the payment method. We imagine different scenarios:
+
+* In some cases (e.g., real-time payments), the merchant can check its account.
+* The merchant and payment service provider will communicate authoritative payment status out of band.
+* Some payment methods may support digitally signing status information in the Payment Request API response.
+
 # Deployment and Status Questions
 
 ## Who is participating in this work:
