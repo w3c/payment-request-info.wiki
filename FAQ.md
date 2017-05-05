@@ -316,9 +316,9 @@ Yes, as indicated by the WebIDL in the specification. See [more on definition of
 
 # Payment Scenario Questions
 
-## Does the API deal with subscriptions?
+## Does the API address subscriptions directly?
 
-No, this version of the API does not address subscriptions in any special way. The API may be used to collect credentials that, in conjunction with an out-of-band agreement, can be used for subscriptions.
+No, this version of the API does not address subscriptions directly. The API may be used to collect credentials that, in conjunction with an out-of-band agreement, can be used for subscriptions.
 
 # Deployment and Status Questions
 
