@@ -13,6 +13,7 @@ This is a list of developer guides for using Payment Request API. See also [Code
 ## Microsoft
 
 * [Payment Request API in Edge](https://docs.microsoft.com/en-us/microsoft-edge/dev-guide/device/payment-request-api)
+* [Using the Payments Request API](https://channel9.msdn.com/Blogs/One-Dev-Minute/Using-the-Payments-Request-API) 
 
 ## Mozilla
 
