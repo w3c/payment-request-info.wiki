@@ -122,6 +122,29 @@ function onServerCheckoutDetailsRetrieved(checkoutObject) {
 }
 ```
 
+# Collect delivery instructions
+
+If the merchant desires to collect extra shipping address fields that are not part of the API, the merchant can show a page with additional `<input type="text">` fields after the checkout. This can be useful for merchants that need explicit delivery instructions, for example.
+
+```javascript
+request.show()
+.then(function(paymentResponse) {
+    // Process payment here.
+    // Close the UI:
+    paymentResponse.complete('success').then(function() {
+        // Request additional shipping address details.
+        const additionalDetailsContainer = document.getElementById('additional-details-container');
+        additionalDetailsContainer.style.display = 'block';
+        window.scrollto(additionalDetailsContainer.getBoundingClientRect().x, 0);
+    }).catch(function(error) {
+        // Handle error.
+    });
+})
+.catch(function(error) {
+    // Handle error.
+});
+```
+
 # Code Examples from Google Developer Guide
 
 * [PaymentRequest Samples](https://googlechrome.github.io/samples/paymentrequest/)
