@@ -122,7 +122,7 @@ function onServerCheckoutDetailsRetrieved(checkoutObject) {
 }
 ```
 
-# Additional User Interface after successful payment
+# Show Additional User Interface after successful payment
 
 If the merchant desires to collect additional information not part of the API (e.g., additional delivery instructions), the merchant can show a page with additional `<input type="text">` fields after the checkout. 
 
