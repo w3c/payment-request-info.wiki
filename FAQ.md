@@ -263,7 +263,7 @@ Payment Request API enables an improved flow:
 
 Yes. There are a number of mechanisms available to developers to detect browser support for the API and availability of at least one payment app. This information can be used by the developer to dynamically adjust the checkout page and provide a fallback ("traditional") checkout page for backwards compatibility. For details, see our [developer guide](https://github.com/w3c/payment-request-info/wiki/DeveloperGuides).
 
-## Does Payment Request API support collection of a separate billing address?
+## Does Payment Request API enable merchants to request a separate billing address?
 
 No, not yet. 
 
