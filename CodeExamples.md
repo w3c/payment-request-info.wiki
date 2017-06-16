@@ -148,3 +148,4 @@ request.show()
 # Code Examples from Google Developer Guide
 
 * [PaymentRequest Samples](https://googlechrome.github.io/samples/paymentrequest/)
+* [Google PaymentRequest codelab](https://g.co/PaymentRequestCodeLab)
