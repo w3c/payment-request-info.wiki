@@ -53,9 +53,7 @@ To ensure the best user experience, browsers and other implementations of Paymen
 
 * For payment methods defined by W3C (and identified with short strings), browsers may validate data according to the normative statements of the payment method specification. This includes both WebIDL requirements (e.g., enum values) and normative statements in prose (e.g., relationships among fields).
   
-## Security and Privacy
-  
-## Considerations in Payment Method Specifications
+## Security and Privacy Considerations in Payment Method Specifications
  
 It is important to protect user data and ensure that it is exchanged securely throughout the network. Authors of payment method specifications may wish to address topics such as:
 
@@ -64,7 +62,7 @@ It is important to protect user data and ensure that it is exchanged securely th
 * regulatory requirements, such as whether data may be stored by a payment app.
 * links for developers to relevant rules defined for the payment method.
    
-## Payee Identity
+### Payee Identity
  
 [Web origin](https://tools.ietf.org/html/rfc6454) information plays an important role on the Web in identifying the payee. In some use cases, origin information may be necessary but insufficient to identify the payee, including:
  
@@ -89,7 +87,7 @@ In these cases, it may be useful to provide a "merchantID" in the <code>data</co
 For security reasons, merchant IDs should not be the merchant's acquirer bank merchant ID number.
 
     
-## Failures and Reconciliation
+### Failures and Reconciliation
  
 Some payment methods may be more sensitive to various failures (e.g., network) than others. To help parties with reconciliation of information after failures, each transaction can be identified with a unique <a href="https://w3c.github.io/payment-request/#id-attribute"><code>id</code> attribute</a>. 
 
