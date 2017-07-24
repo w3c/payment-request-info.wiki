@@ -48,7 +48,7 @@ To ensure the best user experience, browsers and other implementations of Paymen
 
 * For payment methods defined by W3C (and identified with short strings), browsers may validate data according to the normative statements of the payment method specification. This includes both WebIDL requirements (e.g., enum values) and normative statements in prose (e.g., relationships among fields).
   
-## Security and Privacy Considerations in Payment Method Specifications
+## Security and Privacy Considerations
  
 It is important to protect user data and ensure that it is exchanged securely throughout the network. Authors of payment method specifications may wish to address topics such as:
  
