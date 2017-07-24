@@ -1,0 +1,1 @@
+@@Plan to migrate https://w3c.github.io/webpayments/proposals/method-practice/
