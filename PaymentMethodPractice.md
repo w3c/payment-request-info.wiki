@@ -3,11 +3,11 @@ The payment method best practice document describes the practices of integrating
 Status: This is an early draft and we recognize that we need more experience with payment method specifications to strengthen the document.
 
      
-== Introduction ==
+# Introduction
  
 The Payment Request API provides a standard way to initiate payment requests from Web pages and applications. The Web Payments Working Group is designing the API so that it may be used with a broad variety of payment methods, including card payments, direct debits and credits, proprietary payment methods, and distributed ledgers. The purpose of this document is to assist those who wish to describe how to use a given payment method with Payment Request API.
    
-== Payment Method Artifacts ==
+# Payment Method Artifacts
  
 A payment method is a system and set of rules for payments. A number of "artifacts" make it possible use a payment method with the PaymentRequest API:
 
@@ -16,7 +16,7 @@ A payment method is a system and set of rules for payments. A number of "artifac
 * A machine-readable manifest (available when dereferencing the payment method identifier) with instructions about using the payment method in practice (e.g., with information about payment apps that support the payment method). Note: The Web Payments Working Group expects to specify a vocabulary for this manifest file; see the draft [Payment Method Manifest specification](https://w3c.github.io/payment-method-manifest/).
 * A [payment method identifier](https://www.w3.org/TR/payment-method-id/) that serves two purposes: it is used in the matching algorithm of Payment Request API and can be dereferenced for the manifest. 
   
-=== Structure of a Payment Method Specification ===
+## Structure of a Payment Method Specification
  
 A payment method specification SHOULD include:
  
@@ -26,11 +26,11 @@ A payment method specification SHOULD include:
 * Any other payment method-specific requirements that are not addressed by the underlying payment request API, and that developers of payment apps need to take into account when building support for the payment method. See the next section for some payment method specific considerations.
 * Recommended behavior to handle exceptions (e.g., in case of network failures)
     
-== Payment Method Specific Considerations ==
+# Payment Method Specific Considerations
 
 Many payment methods are likely to need to consider these topics in their design and deployment.
   
-=== Conditional Matching Beyond Payment Method Identifier Matching ===
+## Conditional Matching Beyond Payment Method Identifier Matching
  
 For some payment methods, merchants may wish to express that they accept a payment method but only under certain conditions (e.g., "I only credit cards from brand A and debit cards from brand B"). The Web Payments Working Group has discussed several ways to support more sophisticated matching beyond initial payment method identifier matching.
  
@@ -38,13 +38,13 @@ For some payment methods, merchants may wish to express that they accept a payme
 
 * A payment method can define "filters" that enable callers of the API to describe in finer detail the conditions under which they accept that payment method. User agents and third party payment apps can similarly scope their support for that payment method with these filters. In this scenario, a match between payee and payer depends first on matching payment method identifiers, then on filter alignment.
    
-=== User Experience ===
+## User Experience
  
 For some payment methods that require a variety of data from the user (that will figure in the payment response), some of that data may not be required for all transactions. To enable payment apps to provide a streamlined user experience, authors of payment method specifications may wish to address topics such as:
 
 * Allowing the payee to specify which data is required to be able to process the transaction. This information allows the payment app to only request required information from the user, decreasing the risk of abandonment.
    
-=== Request Data Validation ===
+## Request Data Validation
  
 To ensure the best user experience, browsers and other implementations of Payment Request API may perform validation on a payment method's request data. The Web Payments Working Group has the following expectation:
 
@@ -53,9 +53,9 @@ To ensure the best user experience, browsers and other implementations of Paymen
 
 * For payment methods defined by W3C (and identified with short strings), browsers may validate data according to the normative statements of the payment method specification. This includes both WebIDL requirements (e.g., enum values) and normative statements in prose (e.g., relationships among fields).
   
-=== Security and Privacy ===
+## Security and Privacy
   
-=== Considerations in Payment Method Specifications ===
+## Considerations in Payment Method Specifications
  
 It is important to protect user data and ensure that it is exchanged securely throughout the network. Authors of payment method specifications may wish to address topics such as:
 
@@ -64,7 +64,7 @@ It is important to protect user data and ensure that it is exchanged securely th
 * regulatory requirements, such as whether data may be stored by a payment app.
 * links for developers to relevant rules defined for the payment method.
    
-=== Payee Identity ===
+## Payee Identity
  
 [Web origin](https://tools.ietf.org/html/rfc6454) information plays an important role on the Web in identifying the payee. In some use cases, origin information may be necessary but insufficient to identify the payee, including:
  
@@ -89,7 +89,7 @@ In these cases, it may be useful to provide a "merchantID" in the <code>data</co
 For security reasons, merchant IDs should not be the merchant's acquirer bank merchant ID number.
 
     
-=== Failures and Reconciliation ===
+## Failures and Reconciliation
  
 Some payment methods may be more sensitive to various failures (e.g., network) than others. To help parties with reconciliation of information after failures, each transaction can be identified with a unique <a href="https://w3c.github.io/payment-request/#id-attribute"><code>id</code> attribute</a>. 
 
@@ -101,13 +101,13 @@ Some payment methods may be more sensitive to various failures (e.g., network) t
  
 Reconciliation patterns may differ if software exchanging information is owned by the same entity, such as when an organization manages an E-Commerce site and also distributes the payment app the user has selected to pay.
    
-=== Versioning ===
+## Versioning
  
 We anticipate that payment methods will change over time. The Working Group anticipates that the ecosystem will use different payment method identifiers to distinguish versions. A merchant that accepts multiple versions of a payment method can supply multiple identifiers.
 
-== Operational Considerations for Payment Method Owners ==
+# Operational Considerations for Payment Method Owners
   
-== Payment Method Manifest Files ==
+# Payment Method Manifest Files
 
 The Web Payments Working Group is developing a [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) specification to help payment method owners describe how a payment method participates in the Web Payments ecosystem.
 
@@ -115,7 +115,7 @@ Topics to discuss further regarding manifest files:
  
 * Performance. Web site managers should set up mechanisms such as caching to ensure that payment manifest files are served efficiently, as they may be frequently fetched. 
     
-== W3C Publishing Policy for Payment Methods ==
+# W3C Publishing Policy for Payment Methods
  
 W3C plans to publish a small number of payment method specifications (such as [Basic Card Payment](https://www.w3.org/TR/payment-method-basic-card/)) that capture common practice of existing payment methods. This is to:
 
