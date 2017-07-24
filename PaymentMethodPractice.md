@@ -104,7 +104,7 @@ We anticipate that payment methods will change over time. The Working Group anti
 
 # Operational Considerations for Payment Method Owners
   
-# Payment Method Manifest Files
+## Payment Method Manifest Files
 
 The Web Payments Working Group is developing a [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) specification to help payment method owners describe how a payment method participates in the Web Payments ecosystem.
 
