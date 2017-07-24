@@ -1,12 +1,7 @@
-The payment method best practice document describes the practices of integrating property payment method into [Payment Request API](https://www.w3.org/TR/payment-request/)
+The [Payment Request API](https://www.w3.org/TR/payment-request/) provides a standard way to initiate payment requests from Web pages and applications. The Web Payments Working Group is designing the API so that it may be used with a broad variety of payment methods, including card payments, direct debits and credits, proprietary payment methods, and distributed ledgers. The purpose of this document is to assist those who wish to describe how to use a given payment method with Payment Request API.
 
-Status: This is an early draft and we recognize that we need more experience with payment method specifications to strengthen the document.
+**Status**: This is an early draft and we recognize that we need more experience with payment method specifications to strengthen the document.
 
-     
-# Introduction
- 
-The Payment Request API provides a standard way to initiate payment requests from Web pages and applications. The Web Payments Working Group is designing the API so that it may be used with a broad variety of payment methods, including card payments, direct debits and credits, proprietary payment methods, and distributed ledgers. The purpose of this document is to assist those who wish to describe how to use a given payment method with Payment Request API.
-   
 # Payment Method Artifacts
  
 A payment method is a system and set of rules for payments. A number of "artifacts" make it possible use a payment method with the PaymentRequest API:
