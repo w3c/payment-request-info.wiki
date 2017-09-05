@@ -1,0 +1,1 @@
+Here we document some suggestions for payment app developers.
