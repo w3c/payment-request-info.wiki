@@ -1,5 +1,11 @@
 # Two "wallets"
 
+At times, a provider publishing payment handlers may wish to group instruments with greater flexibility and granularity than having them all listed together under a single origin. These use cases include:
+
+* White label wallets - one provider provides wallet services for multiple vendors
+* Multiple user profiles with a single provider (e.g., business wallet vs personal wallet)
+* Multiple instruments held with a single provider
+
 If your [payment handler](https://w3c.github.io/payment-handler/) needs to
 compartmentalize the payment instruments into two wallets, one of the simplest
 approaches is to use two separate service workers with different
