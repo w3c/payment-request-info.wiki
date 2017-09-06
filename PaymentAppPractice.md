@@ -21,6 +21,7 @@ will be able to install two service workers with different responsibilities.
 
 ```json
 {
+  "scope": "/personal/",
   "name": "Bob Pay Personal",
   "icons": [{
     "src": "/img/personal.png"
@@ -83,6 +84,7 @@ self.addEventListener('paymentrequest', function(e) {
 
 ```json
 {
+  "scope": "/business/",
   "name": "Bob Pay Business",
   "icons": [{
     "src": "/img/business.png"
