@@ -25,6 +25,10 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 * [How to take payments on the web with the Payment Request API](https://medium.com/samsung-internet-dev/how-to-take-payments-on-the-web-with-the-payment-request-api-a523f6fc7c1f)
 
+## Digital Bazaar
+
+* [https://www.youtube.com/watch?v=Yb-gWT1t1Rg Digital Bazaar Web Payments Polyfill] and [https://digitalbazaar.com/wp-polyfill/ documentation].
+
 ## W3C
 
 * [Payment Method Best Practice](https://w3c.github.io/webpayments/proposals/method-practice/). This is a draft.
