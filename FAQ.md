@@ -63,6 +63,18 @@ Users benefit from reusing credentials (such as payment information, shipping ad
 
 Then, when visiting a Web site that leverages payment request API, users will have an opportunity to take advantage of the streamlined reuse of stored credentials.
 
+## What is the browser's role in this API?
+
+Note: W3C refers to "user agents" in the specification which most of the time means "browsers" but also refers to any other software that implements the API.
+
+Browsers play two roles in the API. The first involves these activities:
+
+* Compute the intersection of the payment methods that are accepted by the merchant and registered by the user.
+* Display (native) user interface that allows the user to provide contact information, shipping addresses, and matching payment apps.
+* Act as a conduit for data to and from the merchant, and to and from the user (via payment apps).
+
+Browsers are also likely to play a second role, acting as payment apps for a small number of payment methods. As of this writing, the browser makers plan to support Basic Card payments. This means that users will be able to quickly return card information to merchants that has been previously stored in the browser.
+
 ## What does a payment app provider need to do to use the API?
 
 At a high level, a payment app needs to register with a browser to declare which payment method(s) it supports. 
