@@ -293,6 +293,10 @@ Other payment methods may involve additional software integration, legal agreeme
 
 At a high level, the merchant receives the same (or very similar) data through Payment Request API (a JavaScript API) that they would receive through a Web form. Merchants (or their payment service providers) will still need to do what they ordinarily do with that data.
 
+## Can merchants who store card on file still use the API?
+
+Yes, it may be useful for the initial data capture.
+
 # Security Questions
 
 See also:
