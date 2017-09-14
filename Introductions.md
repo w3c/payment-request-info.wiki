@@ -12,6 +12,7 @@
 
 ## Microsoft
 
+* [Microsoft Edge Web Summit 2017](https://channel9.msdn.com/Events/WebPlatformSummit/Microsoft-Edge-Web-Summit-2017)  (go to 5:19:00).
 * [Simpler web payments: Introducing the Payment Request API](https://blogs.windows.com/msedgedev/2016/12/15/payment-request-api-edge/#G91ojZBO1vv5dtK5.97)
 
 ## Samsung
