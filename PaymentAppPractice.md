@@ -141,3 +141,6 @@ self.addEventListener('paymentrequest', function(e) {
 });
 ```
 
+# Platform-specific app integration
+
+* [Android payment app integration into Android web browsers](https://docs.google.com/document/d/1izV4uC-tiRJG3JLooqY3YRLU22tYOsLTNq0P_InPJeE/edit#)
