@@ -1,3 +1,7 @@
+# Icons and Labels
+
+* @@size guidance?
+
 # Two "wallets"
 
 At times, a provider publishing payment handlers may wish to group instruments with greater flexibility and granularity than having them all listed together under a single origin. These use cases include:
