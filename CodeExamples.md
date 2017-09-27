@@ -122,7 +122,7 @@ function onServerCheckoutDetailsRetrieved(checkoutObject) {
 }
 ```
 
-# Show Additional User Interface after successful payment
+# Show Additional User Interface After Successful Payment
 
 If the merchant desires to collect additional information not part of the API (e.g., additional delivery instructions), the merchant can show a page with additional `<input type="text">` fields after the checkout. 
 
@@ -144,6 +144,41 @@ request.show()
     // Handle error.
 });
 ```
+
+# Pre-authorize Transaction
+
+Pre-authorization is something that a payment app can support. Use with [payment handler API](https://w3c.github.io/payment-handler/) (if its design settles on firing a `CanMakePayment` event). Merchant code would look like this:
+
+```javascript
+let paymentRequest = new PaymentRequest(
+    [{supportedMethods: 'https://example.com/preauth'}], ...);
+// Send `CanMakePayment` event to the payment handler.
+paymentRequest.canMakePayment()
+    .then(function(res) {
+      if (res) {
+       // The payment handler has pre-authorized a transaction
+       // with some static amount, e.g., USD $1.00.
+      } else {
+        // Pre-authorization failed or payment handler not installed.
+      }
+    })
+    .catch(function(ex1) {
+      // Unexpected error occurred.
+    })
+;
+```
+
+The payment handler would include the following code:
+
+```javascript
+self.addEventListener('canmakepayment', function(evt) {
+  // Pre-authorize here.
+  let preAuthSuccess = ...;
+  evt.respondWith(preAuthSuccess);
+});
+```
+
+This payment handler would need to live in a service worker at `https://example.com/preauth` scope.
 
 # Code Examples from Google Developer Guide
 
