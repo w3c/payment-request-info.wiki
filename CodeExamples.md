@@ -147,7 +147,7 @@ request.show()
 
 # Pre-authorize Transaction
 
-Pre-authorization is something that a payment app can support. Use with [payment handler API](https://w3c.github.io/payment-handler/) (if its design settles on firing a `CanMakePayment` event). Merchant code would look like this:
+Some use cases (e.g., paying for fuel at a service station) involve pre-authorization of payment. One way to do this is through a Payment Handler (see the [Payment Handler API](https://w3c.github.io/payment-handler/)). At time of writing, that specification includes a `CanMakePayment` that a Payment Handler could make use of to return authorization status. Merchant code would look like this:
 
 ```javascript
 let paymentRequest = new PaymentRequest(
