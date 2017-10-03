@@ -4,8 +4,7 @@
 
 # Allow users to view the certificate chain
 
-* Use existing UI patterns to view certificate chain.
-* @@Based on discussion on 2017-10-03.
+* When displaying a Web-based payment app window, use existing browser UI patterns that enable the user to view the certificate chain.
 
 # Two "wallets"
 
