@@ -427,6 +427,10 @@ Additionally, web sites that use the Payment Request API for each transaction av
 
 Furthermore, enabling the user agent to determine user authentication information relieves the merchant of the duty of ensuring time-local and sufficiently strong authentication.  Additionally, browsers and other payment apps can make use of local affordances such as biometrics and hardware tokens to authenticate users in ways that can be more convenient, more secure, and create less friction for many users and sites.
 
+## Who is liable if browser-stored credentials are compromised?
+
+Please consult the relevant rule-making body for the payment method for an answer.
+
 ## How does Payment Request API affect PCI/DSS compliance?
 
 If the merchant accepts (non-tokenized) card payments, then the Payment Request API is in scope for PCI/DSS.  W3C and PCI are in conversation to understand any potential impact of Payment Request API on PCI/DSS compliance. For relevant PCI/DSS good practice (e.g., if using Payment Request API from within an iframe), see [PCI FAQ 1292](https://pcissc.secure.force.com/faq/articles/Frequently_Asked_Question/Why-is-there-a-different-approach-for-Direct-Post-implementations-than-for-iFrame-and-URL-redirect-what-are-the-technical-differences-and-how-do-they-impact-the-security-of-e-commerce-transactions).
