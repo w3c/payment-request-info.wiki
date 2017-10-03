@@ -6,7 +6,7 @@
 
 * When displaying a Web-based payment app window, use existing browser UI patterns that enable the user to view the certificate chain.
 
-# Two "wallets"
+# Publishing two "wallets" from the same Origin
 
 At times, a provider publishing payment handlers may wish to group instruments with greater flexibility and granularity than having them all listed together under a single origin. These use cases include:
 
