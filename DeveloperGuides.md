@@ -27,7 +27,7 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 ## Digital Bazaar
 
-* [https://www.youtube.com/watch?v=Yb-gWT1t1Rg](Digital Bazaar Web Payments Polyfill) and [https://digitalbazaar.com/wp-polyfill/](documentation).
+* [Digital Bazaar Web Payments Polyfill](https://www.youtube.com/watch?v=Yb-gWT1t1Rg) and [documentation](https://digitalbazaar.com/wp-polyfill/).
 
 ## W3C
 
