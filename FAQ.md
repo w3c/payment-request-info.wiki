@@ -162,7 +162,7 @@ We expect there to be multiple ways to discover and register payment apps, inclu
 
 By design, both. The Web Payments Working Group is working on a specification for how Web applications register to handle payment requests. The Web Payments Working Group is not discussing the integration of native payment apps on proprietary platforms; that is being manged by the owners of those platforms.
 
-## How do browser know which payment apps the user has?
+## How does the browser know which payment apps the user has?
 
 The Web Payments Working Group is developing a specification that defines how this registration takes place for Web-based payment apps. The goal of the Web Payments Working Group is to establish a single registration mechanism for user agents on any system.
 
