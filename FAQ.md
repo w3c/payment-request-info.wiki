@@ -343,7 +343,7 @@ That will depend on the payment method. We imagine different scenarios:
 
 # Payment Scenario Questions
 
-## Does the API address subscriptions directly?
+## Does the API address subscriptions / recurring payments directly?
 
 No, this version of the API does not address subscriptions directly. The API may be used to collect credentials that, in conjunction with an out-of-band agreement, can be used for subscriptions.
 
@@ -363,7 +363,7 @@ That will depend on the payment method. We imagine different scenarios:
 
 ## Which browsers implement this today?
 
-All major browser vendors are currently implementing the specifications. The specifications are still drafts, and there is not yet interoperability across browsers and across platforms (e.g., mobile and desktop).
+As of September 2017, all major browser vendors are implementing the specifications. The specifications are still drafts, and there is not yet interoperability across browsers and across platforms (e.g., mobile and desktop).
 
 ## How do I know whether a given browser has implemented Payment Request API?
 
