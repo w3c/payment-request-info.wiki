@@ -4,7 +4,7 @@ The [Payment Request API](https://www.w3.org/TR/payment-request/) provides a sta
 
 # Payment Method Artifacts
  
-A payment method is a system and set of rules for payments. A number of "artifacts" make it possible use a payment method with the PaymentRequest API:
+A payment method is a system and set of rules for payments. A number of "artifacts" make it possible to use a payment method with the PaymentRequest API:
 
  
 * A "payment method specification," which is a description of the request and response data exchanged between the browser and payment apps when the payment method is invoked.
@@ -43,7 +43,6 @@ For some payment methods that require a variety of data from the user (that will
  
 To ensure the best user experience, browsers and other implementations of Payment Request API may perform validation on a payment method's request data. The Web Payments Working Group has the following expectation:
 
- 
 * For payment methods identified by URL, browsers will treat payment request data as opaque data and not perform validation.
 
 * For payment methods defined by W3C (and identified with short strings), browsers may validate data according to the normative statements of the payment method specification. This includes both WebIDL requirements (e.g., enum values) and normative statements in prose (e.g., relationships among fields).
@@ -59,28 +58,30 @@ It is important to protect user data and ensure that it is exchanged securely th
 ### Payee Identity
  
 [Web origin](https://tools.ietf.org/html/rfc6454) information plays an important role on the Web in identifying the payee. In some use cases, origin information may be necessary but insufficient to identify the payee, including:
- 
+
 * On hosted checkout pages, and
 * when a site otherwise provides services for multiple merchants.
- 
+
 In these cases, it may be useful to provide a "merchantID" in the <code>data</code> field of the payment request. Payment method specific data offers one way to avoid identifier conflicts across payment methods:
 
  
-<pre>
-	    new PaymentRequest(
-              [{
-              supportedMethods: ["https://example.com/method1"],
-              data: {merchantId: "1234567890"}
-           }, {
-              supportedMethods: ["https://example.com/method2"],
-              data: {merchantId: "ASDFGHJKL"}
-            }], shoppingCart).show();
-           
-</pre>
- 
+```javascript
+new PaymentRequest(
+      {
+        supportedMethods : ["https://example.com/method1"],
+        data : {merchantId : "1234567890"}
+      },
+      {
+        supportedMethods : ["https://example.com/method2"],
+        data : {merchantId : "ASDFGHJKL"}
+      }
+    ],
+    shoppingCart)
+    .show();
+```
+
 For security reasons, merchant IDs should not be the merchant's acquirer bank merchant ID number.
 
-    
 ## Failures and Reconciliation
  
 Some payment methods may be more sensitive to various failures (e.g., network) than others. To help parties with reconciliation of information after failures, each transaction can be identified with a unique <a href="https://w3c.github.io/payment-request/#id-attribute"><code>id</code> attribute</a>. 
@@ -104,8 +105,17 @@ We anticipate that payment methods will change over time. The Working Group anti
 The Web Payments Working Group is developing a [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/) specification to help payment method owners describe how a payment method participates in the Web Payments ecosystem.
 
 Topics to discuss further regarding manifest files:
- 
-* Performance. Web site managers should set up mechanisms such as caching to ensure that payment manifest files are served efficiently, as they may be frequently fetched. 
+
+* Performance. Web site managers should set up mechanisms such as caching to ensure that payment manifest files are served efficiently, as they may be frequently fetched. In addition to server-side caching, the webserver can signal to the user agent the period of time when it's OK to use the version cached in the user agent. This can be accomplished via HTTP cache headers. If the web server is resource constrained and the manifest is expected to rarely change, the webmaster should set a longer `max-age`:
+
+```
+Cache-Control: max-age=31540000
+``` 
+If the manifest is expected to change frequently, the webmaster should set a shorter `max-age`:
+```
+Cache-Control: max-age=86400
+```
+The user agents should adhere to these directives when determining how long as manifest can be cached.
 
 ## OpenWindow instead of Redirects
 
