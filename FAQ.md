@@ -383,7 +383,7 @@ Interoperability will continue to increase in 2017, especially on mobile. We do 
 
 ## When does W3C expect the standard to be completed?
 
-* The Web Payments Working Group [charter](https://www.w3.org/Payments/WG/charter-201510.html) sets an expectation that Payment Request API will become a W3C Recommendation by the end of 2017. That will depend in part on the extent of interoperable implementations.  
+* As of November 2017, W3C expects Payment Request API to become a W3C Recommendation by mid-2018. That will depend in part on the extent of interoperable implementations.  
 
 ## Is Payment Request API just for the Web?
 
