@@ -148,7 +148,7 @@ To create a payment method that can be used with this API, the following informa
 
 For an example, see the the [Basic Card Payment specification](http://www.w3.org/TR/payment-method-basic-card/) illustrates how to write a specification for a payment method. The Working Group anticipates publishing such specifications for a variety of payment methods, but others may also publish their own payment method specifications.
 
-See also the [Payment Method Good Practices(https://github.com/w3c/payment-request-info/wiki/PaymentMethodPractice).
+See also the [Payment Method Good Practices](https://github.com/w3c/payment-request-info/wiki/PaymentMethodPractice).
 
 # General Payment App Questions
 
