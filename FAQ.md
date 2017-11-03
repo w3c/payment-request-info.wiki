@@ -139,14 +139,16 @@ They can, although the specifications are silent on how that information is hand
 
 Yes; see the draft [Payment Method Manifest specification](https://w3c.github.io/payment-method-manifest/).
 
-## What is necessary to create a payment that works with Payment Request API?
+## What is necessary to create a payment method that works with Payment Request API?
 
-To use a payment method with this API, the following information is be required:
+To create a payment method that can be used with this API, the following information is be required:
 
 * An identifier for the payment method; see the [Payment Method Identifier specification](http://www.w3.org/TR/payment-method-id/).
 * A description of data provided by the merchant to the payment app ("request data") and the data returned by the payment app to the merchant through the user agent ("response data").
 
 For an example, see the the [Basic Card Payment specification](http://www.w3.org/TR/payment-method-basic-card/) illustrates how to write a specification for a payment method. The Working Group anticipates publishing such specifications for a variety of payment methods, but others may also publish their own payment method specifications.
+
+See also the [Payment Method Good Practices(https://github.com/w3c/payment-request-info/wiki/PaymentMethodPractice).
 
 # General Payment App Questions
 
