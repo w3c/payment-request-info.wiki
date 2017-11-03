@@ -419,6 +419,10 @@ The merchant/processor submits the card details for processing, whether they wer
 
 If the payment is processed within a payment app and it is a card payment that requires 3D Secure then the payment app displays a window that renders the redirect URL (as is done with native mobile apps).
 
+## How will Payment Request API work with 3D Secure v2?
+
+As of November 2017, this is an active area of discussion within the Web Payments Working Group.
+
 ## What is the relationship to ISO 20022 messages?
 
 There is mostly no relationship. The Payment Request API facilitates data collection and exchange, but does not specify the shape of the data. Whether merchants receive data through a Web form or through Payment Request API, they still need to transform it on the backend into the messages and formats required by different payment systems. 
