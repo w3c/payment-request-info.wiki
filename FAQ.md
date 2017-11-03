@@ -197,6 +197,10 @@ Because the specifications are still in development, there are not many payment 
 
 Yes. Once selected by the user and launched, payment apps can do many things, including notifying the user that the payment app does not accept payment requests from the site.
 
+## How should I design a payment app that works with this ecosystem?
+
+See [Payment App Good Practices](https://github.com/w3c/payment-request-info/wiki/PaymentAppPractice).
+
 # Payment App Display and Ordering Questions
 
 ## How are matching payment apps displayed to the user?
