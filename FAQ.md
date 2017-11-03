@@ -1,4 +1,4 @@
-**Status**: This document is a DRAFT for discussion by the Web Payments Working Group. It does not reflect consensus and may include errors.
+Please send suggestions or corrections to public-payments-strategy@w3.org.
 
 # Table of Contents
 
