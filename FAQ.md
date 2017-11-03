@@ -253,7 +253,9 @@ Merchants can simplify checkout pages in several ways, including:
 
 There is no requirement to use a particular button; the API may be used one or more times on a checkout page with different payment methods and different buttons.
 
-W3C may provide a recognizable button so that on sites across the Web, users can predict the user experience they will have when they choose that button.
+W3C may provide a recognizable button so that on sites across the Web, users can predict the user experience they will have when they push that button.
+
+Please see the [information about branding](https://github.com/w3c/payment-request-info/wiki/Branding).
 
 ## What is the impact on other buttons one typically sees on a checkout page?
 
