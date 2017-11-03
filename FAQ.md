@@ -124,7 +124,7 @@ Two ways:
 ## What payment methods is W3C defining?
 
 * [Basic Card Payment](https://www.w3.org/TR/payment-method-basic-card/) is in active development by the [Web Payments Working Group](https://www.w3.org/Payments/WG/)
-* W3C is also discussing proposals for two more payment method specifications about Tokenized Card Payments and Credit Transfers. Those are not yet formal deliverables of the Web Payments Working Group
+* W3C is also discussing proposals for two more payment method specifications for Tokenized Card Payments, Credit Transfers, and Interledger Payments (ILP). As of November 2017, these are not yet formal deliverables of the Web Payments Working Group.
 
 ## What payment methods are available today to be used with the API?
 
