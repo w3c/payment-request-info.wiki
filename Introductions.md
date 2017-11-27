@@ -18,3 +18,4 @@
 ## Samsung
 
 * [How to take payments on the web with the Payment Request API](https://medium.com/samsung-internet-dev/how-to-take-payments-on-the-web-with-the-payment-request-api-a523f6fc7c1f#.1xin5qiku)
+* [How to accept Samsung Pay on your website, using Web Payments](https://medium.com/samsung-internet-dev/how-to-accept-samsung-pay-on-your-website-using-web-payments-c2fcd4d26c02)
