@@ -7,6 +7,7 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 ## Google
 * [Google Payment Request API: an Integration Guide](https://developers.google.com/web/fundamentals/getting-started/primers/payment-request/)
+* [Deep Dive into Payment Request API](https://developers.google.com/web/fundamentals/payments/deep-dive-into-payment-request)
 * [Payment Request UX considerations](https://developers.google.com/web/fundamentals/discovery-and-monetization/payment-request/payment-request-ux-considerations)
 * [Integrating Android Pay into Payment Request](https://developers.google.com/web/fundamentals/discovery-and-monetization/payment-request/android-pay)
 * [Android payment app integration into Android web browsers](https://docs.google.com/document/d/1izV4uC-tiRJG3JLooqY3YRLU22tYOsLTNq0P_InPJeE/edit#heading=h.vrmq06jikoeh)
