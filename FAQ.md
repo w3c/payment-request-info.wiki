@@ -421,7 +421,7 @@ If the payment is processed within a payment app and it is a card payment that r
 
 ## How will Payment Request API work with 3D Secure v2?
 
-As of November 2017, this is an active area of discussion within the Web Payments Working Group.
+As of January 2018, the Web Payments Working Group has a [3DS task force](https://github.com/w3c/3ds/) to address this questions.
 
 ## What is the relationship to ISO 20022 messages?
 
