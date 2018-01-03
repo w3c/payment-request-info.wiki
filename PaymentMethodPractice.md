@@ -117,6 +117,10 @@ Cache-Control: max-age=86400
 ```
 The user agents should adhere to these directives when determining how long as manifest can be cached.
 
+## Just-in-time Registration
+
+In development; see [payment handler issue 240](https://github.com/w3c/payment-handler/issues/240)
+
 ## OpenWindow instead of Redirects
 
 Historically, users accessing proprietary payment methods from a merchant site are redirected to a site managed by the payment method owner. After completing payment, the user is redirected to the merchant site. This experience can be disorienting to the uesr.
