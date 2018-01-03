@@ -119,7 +119,7 @@ The user agents should adhere to these directives when determining how long as m
 
 ## Just-in-time Registration
 
-In development; see [payment handler issue 240](https://github.com/w3c/payment-handler/issues/240)
+In development; see [payment handler issue 240](https://github.com/w3c/payment-handler/issues/240) and [pull request on Web App Manifest spec](https://github.com/w3c/manifest/pull/634)
 
 ## OpenWindow instead of Redirects
 
