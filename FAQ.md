@@ -348,7 +348,9 @@ Note: W3C's Web Authentication Working Group is working on new standards for str
 
 ## Is Payment Request API called in a Secure Context?
 
-Yes, as indicated by the WebIDL in the specification. See [more on definition of Secure Context](https://heycam.github.io/webidl/#SecureContext).
+Yes, as indicated by the WebIDL in the specification. See [more on definition of Secure Context](https://heycam.github.io/webidl/#SecureContext). 
+
+Please note that browser implementations may vary in exactly what they support. For instance, Chrome considers the following to be secure contexts: "https://", "file://", and localhost URLs. 
 
 ## For push payment methods, how does the merchant know the payment response has not been tampered with?
 
