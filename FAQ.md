@@ -325,6 +325,14 @@ Browsers use a variety of mechanisms to store sensitive user information, includ
 
 That is an implementation detail for each payment app. Storage on the back-end is entirely up to the payment provider.
 
+## Is user gesture required to activate Payment Request API?
+
+Yes. PaymentRequest.show() requires user gesture, which means that PaymentRequest.show() should be triggered, for example, via a button event handler.
+
+## Do browser implementations enforce this user gesture requirement?
+
+Yes, that is the expectation.
+
 ## Does the API include user authentication?
 
 No. 
