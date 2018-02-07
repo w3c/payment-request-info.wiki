@@ -1,3 +1,5 @@
+Note: We are planning to migrate these code examples to [MDN pages on Payment Request API](https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API).
+
 # Feature Detect Support for Payment Request API
 
 If the user's browser supports PaymentRequest, the merchant page updates the checkout button to use PaymentRequest instead of using legacy web forms.
