@@ -16,6 +16,7 @@ This is a list of developer guides for using Payment Request API. See also [Code
 ## Microsoft
 
 * [Payment Request API in Edge](https://docs.microsoft.com/en-us/microsoft-edge/dev-guide/device/payment-request-api)
+* [Payment Request API Samples](https://developer.microsoft.com/en-us/microsoft-edge/testdrive/demos/paymentrequest/)
 * [Using the Payments Request API](https://channel9.msdn.com/Blogs/One-Dev-Minute/Using-the-Payments-Request-API) 
 * [Advancing commerce: Bring a fast and easy checkout experience to your customers across the web, UWP platform, and bots](https://channel9.msdn.com/Events/Build/2017/P4055)
 
