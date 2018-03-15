@@ -126,10 +126,10 @@ In development; see [payment handler issue 240](https://github.com/w3c/payment-h
 As of March 2018, implementation behavior around canMakePayment is still evolving. Here is a summary of expectations:
 
 * canMakePayment is called when:
-  * Origin of payment method and payment handler is the same
+  * The payment method and payment handler share the same origin.
   * If origins of payment method and payment handler are different and in the payment method manifest, supportedOrigins is not specified OR is specified with a value other than "*".
 * canMakePayment is called:
-  * For W3C-defined payment methods
+  * For W3C-defined payment methods.
   * If origins of payment method and payment handler are different and in the payment method manifest, supportedOrigins has the value "*".
 
 ## OpenWindow instead of Redirects
