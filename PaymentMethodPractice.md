@@ -121,6 +121,11 @@ The user agents should adhere to these directives when determining how long as m
 
 In development; see [payment handler issue 240](https://github.com/w3c/payment-handler/issues/240) and [pull request on Web App Manifest spec](https://github.com/w3c/manifest/pull/634)
 
+## canMakePayment Implementation
+
+As of March 2018, implementation behavior around canMakePayment is still evolving. Here is a summary of expectations
+
+
 ## OpenWindow instead of Redirects
 
 Historically, users accessing proprietary payment methods from a merchant site are redirected to a site managed by the payment method owner. After completing payment, the user is redirected to the merchant site. This experience can be disorienting to the uesr.
