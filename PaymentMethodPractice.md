@@ -127,8 +127,8 @@ As of March 2018, implementation behavior around canMakePayment is still evolvin
 
 * canMakePayment is called when:
   * The payment method and payment handler share the same origin.
-  * If origins of payment method and payment handler are different and in the payment method manifest, supportedOrigins is not specified OR is specified with a value other than "*".
-* canMakePayment is called:
+  * If origins of payment method and payment handler are different and in the payment method manifest, supportedOrigins includes the origin of the payment handler.
+* canMakePayment is not called:
   * For W3C-defined payment methods.
   * If origins of payment method and payment handler are different and in the payment method manifest, supportedOrigins has the value "*".
 
