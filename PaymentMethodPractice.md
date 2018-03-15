@@ -121,16 +121,16 @@ The user agents should adhere to these directives when determining how long as m
 
 In development; see [payment handler issue 240](https://github.com/w3c/payment-handler/issues/240) and [pull request on Web App Manifest spec](https://github.com/w3c/manifest/pull/634)
 
-## canMakePayment Implementation
+## `CanMakePaymentEvent` Implementation
 
-As of March 2018, implementation behavior around canMakePayment is still evolving. Here is a summary of expectations:
+As of March 2018, implementation behavior around `CanMakePaymentEvent` is still evolving. Here is a summary of expectations:
 
-* canMakePayment is called when:
+* `CanMakePaymentEvent` is fired in the Payment Handler when:
   * The payment method and payment handler share the same origin.
-  * If origins of payment method and payment handler are different and in the payment method manifest, supportedOrigins includes the origin of the payment handler.
-* canMakePayment is not called:
+  * If origins of payment method and payment handler are different and in the payment method manifest, `"supported_origins"` list includes the origin of the payment handler.
+* `CanMakePaymentEvent` is not fired:
   * For W3C-defined payment methods.
-  * If origins of payment method and payment handler are different and in the payment method manifest, supportedOrigins has the value "*".
+  * If origins of payment method and payment handler are different and in the payment method manifest, `"supported_origins"` is absent or has the value `"*"`.
 
 ## OpenWindow instead of Redirects
 
