@@ -127,10 +127,10 @@ As of March 2018, implementation behavior around `CanMakePaymentEvent` is still 
 
 * `CanMakePaymentEvent` is fired in the Payment Handler when:
   * The payment method and payment handler share the same origin.
-  * If (a) origins of payment method and payment handler are different, and (b) in the payment method manifest, `"supported_origins"` includes the origin of the payment handler.
+  * If (a) the origins of the payment method and payment handler are different, and (b) in the payment method manifest, `"supported_origins"` includes the origin of the payment handler.
 * `CanMakePaymentEvent` is not fired:
   * For W3C-defined payment methods.
-  * If (a) origins of payment method and payment handler are different, and (b) in the payment method manifest, `"supported_origins"` is absent or has the value `"*"`.
+  * If (a) the origins of the payment method and payment handler are different, and (b) in the payment method manifest, `"supported_origins"` is absent or has the value `"*"`.
 
 ## OpenWindow instead of Redirects
 
