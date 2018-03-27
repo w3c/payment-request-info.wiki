@@ -115,7 +115,7 @@ The user agents should adhere to these directives when determining how long as m
 
 ## Just-in-time Registration
 
-In development; see [payment handler issue 240](https://github.com/w3c/payment-handler/issues/240) and [pull request on Web App Manifest spec](https://github.com/w3c/manifest/pull/634)
+In development; see [payment handler issue 240](https://github.com/w3c/payment-handler/issues/240) and [pull request on Web App Manifest spec](https://github.com/w3c/manifest/pull/634). The browser may be able to leverage information in the payment method manifest to propose apps to the user that (1) the merchant accepts but (2) that the user has not yet registered with the browser.
 
 ## `CanMakePaymentEvent` Implementation
 
