@@ -25,13 +25,9 @@ A payment method specification SHOULD include:
 
 Many payment methods are likely to need to consider these topics in their design and deployment.
   
-## Conditional Matching Beyond Payment Method Identifier Matching
+## Capability Matching Beyond Payment Method Identifier Matching
  
-For some payment methods, merchants may wish to express that they accept a payment method but only under certain conditions (e.g., "I only credit cards from brand A and debit cards from brand B"). The Web Payments Working Group has discussed several ways to support more sophisticated matching beyond initial payment method identifier matching.
- 
-* Parties may mint payment method identifiers to represent different conditions. This scalable approach may work well for a small number of independent conditions, but may not scale well for complex relationships.
-
-* A payment method can define "filters" that enable callers of the API to describe in finer detail the conditions under which they accept that payment method. User agents and third party payment apps can similarly scope their support for that payment method with these filters. In this scenario, a match between payee and payer depends first on matching payment method identifiers, then on filter alignment.
+For some payment methods, merchants may wish to express that they accept a payment method but only under certain conditions (e.g., "I only credit cards from brand A and debit cards from brand B"). See the section below on `CanMakePaymentEvent` Implementation.
    
 ## User Experience
  
