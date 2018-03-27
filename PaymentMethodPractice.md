@@ -25,7 +25,7 @@ A payment method specification SHOULD include:
 
 Many payment methods are likely to need to consider these topics in their design and deployment.
 
-## Ecosystem Openness
+## Payment Handler Ecosystem
 
 Payment method owners may take several approaches to deploying a new payment method:
 
