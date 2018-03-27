@@ -24,6 +24,15 @@ A payment method specification SHOULD include:
 # Payment Method Specific Considerations
 
 Many payment methods are likely to need to consider these topics in their design and deployment.
+
+## Ecosystem Openness
+
+Payment method owners may take several approaches to deploying a new payment method:
+
+* **Proprietary payment method.** If a payment method owner wishes to exercise control over which payment handlers may service the payment method, they should use a URL identifier for the payment method and provide a payment method manifest to authorize trusted handlers.
+* **Standardized payment method.** By design, standardized payment methods allow any payment handler to service them. 
+
+Note: For related information, see [discussion about the iDeal network](https://github.com/w3c/payment-handler/issues/251) in light of Payment Request API.
   
 ## Capability Matching Beyond Payment Method Identifier Matching
  
