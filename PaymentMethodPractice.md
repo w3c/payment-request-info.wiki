@@ -38,8 +38,7 @@ If the payment method owner only authorizes its own payment handler, the payment
   "default_applications": ["https://payments.com/app.json"]
 }
 ```
-
-If the payment method owner wishes to allow partners' payment handlers, they should be in the supported origins list:
+If the payment method owner wishes to authorize payment handlers from other partner origins, the payment method manifest should identify them as <code>supported_origins</code>:
 
 ```json
 {
