@@ -45,7 +45,7 @@ If the payment method owner wishes to authorize payment handlers from other part
   "supported_origins": ["https://partner1.com", "https://partner2.com"]
 }
 ```
-* **Open URL-based payment method.** If a payment method owner wishes to open access to all payment handlers, they should use a URL identifier for the payment method and provide the following payment method manifest.
+* **Open URL-based payment method.** If the payment method owner wishes to allow open access by all payment handlers, they should use a URL identifier for the payment method and provide the following payment method manifest.
 
 ```json
 {
