@@ -31,7 +31,7 @@ Payment method owners may take several approaches to deploying a new payment met
 
 * **Proprietary URL-based payment method.** If a payment method owner wishes to exercise control over which payment handlers may service the payment method, they should use a URL identifier for the payment method and provide a payment method manifest to authorize trusted handlers.
 
-If the payment method owner wishes to use only its own payment handler, it should be the default.
+If the payment method owner only authorizes its own payment handler, the payment method manifest should identify it as the default. In this example, the payment handler is identified by the URL <code>https://payments.com/app.json</code>:
 
 ```json
 {
