@@ -29,7 +29,31 @@ Many payment methods are likely to need to consider these topics in their design
 
 Payment method owners may take several approaches to deploying a new payment method:
 
-* **Proprietary payment method.** If a payment method owner wishes to exercise control over which payment handlers may service the payment method, they should use a URL identifier for the payment method and provide a payment method manifest to authorize trusted handlers.
+* **Proprietary URL-based payment method.** If a payment method owner wishes to exercise control over which payment handlers may service the payment method, they should use a URL identifier for the payment method and provide a payment method manifest to authorize trusted handlers.
+
+If the payment method owner wishes to use only its own payment handler, it should be the default.
+
+```json
+{
+  "default_applications": ["https://payments.com/app.json"]
+}
+```
+
+If the payment method owner wishes to allow partners' payment handlers, they should be in the supported origins list:
+
+```json
+{
+  "supported_origins": ["https://partner1.com", "https://partner2.com"]
+}
+```
+* **Open URL-based payment method.** If a payment method owner wishes to open access to all payment handlers, they should use a URL identifier for the payment method and provide the following payment method manifest.
+
+```json
+{
+  "supported_origins": "*"
+}
+```
+
 * **Standardized payment method.** By design, standardized payment methods allow any payment handler to service them. This enables payment handler innovation without requiring changes to the merchant site or maintenance of a payment method manifest file.
 
 Note: For related information, see [discussion about the iDeal network](https://github.com/w3c/payment-handler/issues/251) in light of Payment Request API.
