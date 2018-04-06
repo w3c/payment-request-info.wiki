@@ -4,6 +4,10 @@
 
 * [Web Payments Overview 1.0](https://www.w3.org/TR/webpayments-overview/)
 
+## Apple
+
+* [Introducing the Payment Request API for Apple Pay](https://webkit.org/blog/8182/introducing-the-payment-request-api-for-apple-pay/)
+
 ## Google
 
 * [Google and Alipay presentation at Google I/O, 18 May 2017](https://www.youtube.com/watch?v=hU89pPBmhds)
