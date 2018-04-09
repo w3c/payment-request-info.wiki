@@ -59,7 +59,7 @@ Note: For related information, see [discussion about the iDeal network](https://
   
 ## Capability Matching Beyond Payment Method Identifier Matching
  
-For some payment methods, merchants may wish to express that they accept a payment method but only under certain conditions (e.g., "I only credit cards from brand A and debit cards from brand B"). See the section below on `CanMakePaymentEvent` Implementation.
+For some payment methods, merchants may wish to express that they accept a payment method but only under certain conditions (e.g., "I only accept credit cards from brand A and debit cards from brand B"). See the section below on `CanMakePaymentEvent` Implementation.
    
 ## User Experience
  
