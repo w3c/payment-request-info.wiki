@@ -94,7 +94,7 @@ In these cases, it may be useful to provide a "merchantID" in the <code>data</co
 
  
 ```javascript
-new PaymentRequest(
+new PaymentRequest([
       {
         supportedMethods : ["https://example.com/method1"],
         data : {merchantId : "1234567890"}
