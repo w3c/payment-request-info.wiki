@@ -176,6 +176,7 @@ Payment Request API defines an algorithm that considers:
 
 * Whether the payment app supports any of the payment methods accepted by the merchant. The merchant declares which payment methods it supports through a list of payment method identifiers passed through the API.
 * In addition, some payment methods enable merchants and payment apps to describe in more detail the conditions under which they accept or support those payment methods. This "capability" information is also used to determine whether a payment app matches for a given transaction.
+* Browsers may also implement other specifications that have an impact on matching, including [Payment Method Manifest](https://w3c.github.io/payment-method-manifest/).
 
 ## What payment apps should a merchant support?
 
