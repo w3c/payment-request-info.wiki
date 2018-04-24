@@ -24,9 +24,21 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 * [MDN Payment Request API](https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API)
 
+## Apple 
+
+* [Introducing the Payment Request API for Apple Pay](https://webkit.org/blog/8182/introducing-the-payment-request-api-for-apple-pay/)
+
 ## Samsung
 
 * [How to take payments on the web with the Payment Request API](https://medium.com/samsung-internet-dev/how-to-take-payments-on-the-web-with-the-payment-request-api-a523f6fc7c1f)
+
+## Stripe
+
+* [Payment Request API at Stripe](https://stripe.com/docs/payment-request-api)
+
+## Braintree
+
+* [Payment Request API at Braintree](https://developers.braintreepayments.com/guides/payment-request/overview)
 
 ## Digital Bazaar
 
