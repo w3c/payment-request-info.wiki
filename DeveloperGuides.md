@@ -47,24 +47,3 @@ This is a list of developer guides for using Payment Request API. See also [Code
 ## W3C
 
 * [Payment Method Best Practice](https://w3c.github.io/webpayments/proposals/method-practice/). This is a draft.
-
-# Checkout page considerations
-
-* See [Payment Request UX considerations](https://developers.google.com/web/fundamentals/discovery-and-monetization/payment-request/payment-request-ux-considerations)
-
-## Managing backwards compatibility 
-
-## Adjusting checkout page based on payment app availability
-
-## Label presentation
-
-* See discussion from 23 March 2017
-* E.g., use OS guidelines
-
-## Coupon codes
-
-# User Experience Patterns
-
-# Privacy considerations
-
-# Security considerations
