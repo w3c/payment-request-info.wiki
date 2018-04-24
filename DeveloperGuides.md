@@ -46,4 +46,4 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 ## W3C
 
-* [Payment Method Best Practice](https://w3c.github.io/webpayments/proposals/method-practice/). This is a draft.
+* [Payment Method Best Practice](https://github.com/w3c/payment-request-info/wiki/PaymentMethodPractice).
