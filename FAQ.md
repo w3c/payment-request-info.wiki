@@ -288,6 +288,13 @@ Yes. There are a number of mechanisms available to developers to detect browser 
 
 No, not yet. 
 
+## canMakePayment() always returns false. Why?
+
+Check the following:
+
+* Does the browser you are testing with have stored cards?
+* Are you using a valid SSL Certificate?
+
 # Backend Questions
 
 ## What does a merchant need to do to accept a particular payment method?
