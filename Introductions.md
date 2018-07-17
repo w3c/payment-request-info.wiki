@@ -5,6 +5,7 @@
 * [Google and Alipay presentation at Google I/O, 18 May 2017](https://www.youtube.com/watch?v=hU89pPBmhds)
 * [Zach Koch introduction at Chrome Dev Summit 2016](https://www.youtube.com/watch?v=U0LkQijSeko)
 * [Bringing Easy and Fast Checkout with Payment Request API](https://developers.google.com/web/updates/2016/07/payment-request)
+* [What’s new for online checkout (Google I/O, May 2018)](https://www.youtube.com/watch?time_continue=1382&v=7dUzh2_mC8c), which is about the Payment Handler API.
 
 ## Apple
 
