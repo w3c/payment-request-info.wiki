@@ -37,7 +37,7 @@ The user selects a payment app to pay. The payment app may involve further user 
 ## What are the primary benefits of the API?
 
 * Improved user experience in a variety of ways including: less typing, consistency across Web sites, consistency across browsers and operating systems, and new browser features to streamline checkout.
-* Increased conversion (that is: lower cart abandonment). While we do not yet have significant data to confirm this expectation, Google has reported that autocomplete alone can increase conversions by 25; this API intends to improve on autocomplete.
+* Faster checkout.
 * Easier development of checkout pages for merchants or their service providers.
 * Improved security. Payment Request API has the potential to reduce opportunities for fraud, and may facilitate the adoption of more secure payment methods.
 * Lower liability. In the past, to create a streamlined user experience, merchants needed to store user payment credentials. This is no longer necessary, which may help reduce some merchant liability.
