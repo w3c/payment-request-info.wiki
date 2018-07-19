@@ -373,6 +373,8 @@ That will depend on the payment method. We imagine different scenarios:
 
 No, this version of the API does not address subscriptions directly. The API may be used to collect credentials that, in conjunction with an out-of-band agreement, can be used for subscriptions.
 
+The Working Group is also discussing tokenized card payment use cases, including supporting the flow of tokens that may be used for recurring payments.
+
 ## For push payment methods, how does a merchant know when it has been paid?
 
 That will depend on the payment method. We imagine different scenarios:
