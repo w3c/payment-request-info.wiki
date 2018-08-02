@@ -151,7 +151,7 @@ In development; see [payment handler issue 240](https://github.com/w3c/payment-h
 
 ## `CanMakePaymentEvent` Implementation
 
-As of March 2018, implementation behavior around `CanMakePaymentEvent` is still evolving. Here is a summary of expectations:
+As of March 2018, implementation behavior around `CanMakePaymentEvent` is still evolving. Here is a summary of expectations. In what follows, "payment handler origin" refers to the origin of the service worker registration scope.
 
 * `CanMakePaymentEvent` is fired in the Payment Handler when:
   * The payment method and payment handler share the same origin.
