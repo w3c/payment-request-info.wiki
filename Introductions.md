@@ -22,6 +22,11 @@
 * [How to accept Samsung Pay on your website, using Web Payments](https://medium.com/samsung-internet-dev/how-to-accept-samsung-pay-on-your-website-using-web-payments-c2fcd4d26c02)
 * [How to take payments on the web with the Payment Request API](https://medium.com/samsung-internet-dev/how-to-take-payments-on-the-web-with-the-payment-request-api-a523f6fc7c1f#.1xin5qiku)
 
+## Demos 
+
+* [Worldline](https://www.w3.org/2018/06/worldline.html)
+* [Shopify](https://www.w3.org/2018/08/shopify.html)
+
 ## W3C
 
 * [Web Payments Overview 1.0](https://www.w3.org/TR/webpayments-overview/)
