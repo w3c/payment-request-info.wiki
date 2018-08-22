@@ -40,6 +40,10 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 * [Payment Request API at Braintree](https://developers.braintreepayments.com/guides/payment-request/overview)
 
+## Worldline
+
+* [New Web payment standards](https://blog.worldline.tech/2018/07/25/new-web-standards.html)
+
 ## Digital Bazaar
 
 * [Digital Bazaar Web Payments Polyfill](https://www.youtube.com/watch?v=Yb-gWT1t1Rg) and [documentation](https://digitalbazaar.com/wp-polyfill/).
