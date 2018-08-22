@@ -26,6 +26,7 @@
 
 * [Worldline](https://www.w3.org/2018/06/worldline.html)
 * [Shopify](https://www.w3.org/2018/08/shopify.html)
+* [Worldpay](https://www.w3.org/2018/08/worldpay.html)
 
 ## W3C
 
