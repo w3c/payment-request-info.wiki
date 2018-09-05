@@ -160,6 +160,8 @@ More or less. Because the phrase "digital wallet" means different things to diff
 
 We expect there to be multiple ways to discover and register payment handlers, including visiting Web sites ("Web-based payment handlers") and downloading payment handlers from mobile operating system stores.
 
+See also work on [just-in-time registration](https://github.com/w3c/payment-request-info/wiki/PaymentMethodPractice#just-in-time-registration).
+
 ## Are payment handlers native mobile apps or Web apps? 
 
 By design, both. The Web Payments Working Group is working on a specification for how Web applications register to handle payment requests. The Web Payments Working Group is not discussing the integration of native payment handlers on proprietary platforms; that is being manged by the owners of those platforms.
@@ -327,7 +329,10 @@ See also:
 
 ## How does the browser store information securely?
 
-Browsers use a variety of mechanisms to store sensitive user information, including cookies, IndexedDB, local storage, and operating system capabilities. W3C is also developing new related technologies such as Web Authentication and the Credential Management API.
+That is an implementation detail for each browser. For detailed information, please contact each browser vendor. Here are some starting points for some browsers:
+
+* [Firefox](https://wiki.mozilla.org/Firefox/Features/Web_Payments/Privacy_%26_Security_Considerations#How_Data_is_Secured_on_Device)
+* [Webkit/Safari](https://support.apple.com/en-us/HT203027)
 
 ## How do payment handlers store information securely?
 
