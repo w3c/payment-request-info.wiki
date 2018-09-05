@@ -331,6 +331,7 @@ See also:
 
 That is an implementation detail for each browser. For detailed information, please contact each browser vendor. Here are some starting points for some browsers:
 
+* [Chrome](https://dev.chromium.org/Home/chromium-security/security-faq#TOC-Does-the-Password-Manager-store-my-passwords-encrypted-on-disk-)
 * [Firefox](https://wiki.mozilla.org/Firefox/Features/Web_Payments/Privacy_%26_Security_Considerations#How_Data_is_Secured_on_Device)
 * [Webkit/Safari](https://support.apple.com/en-us/HT203027)
 
