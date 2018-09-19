@@ -59,7 +59,7 @@ Note: For related information, see [discussion about the iDeal network](https://
   
 ## Capability Matching Beyond Payment Method Identifier Matching
  
-For some payment methods, merchants may wish to express that they accept a payment method but only under certain conditions (e.g., "I only accept credit cards from brand A and debit cards from brand B"). See the section below on `CanMakePaymentEvent` Implementation.
+For some payment methods, merchants may wish to express that they accept a payment method but only under certain conditions (e.g., "I only accept credit cards from brand A and debit cards from brand B"). See "Filtering of Payment Instruments" in the Payment Handler API.
    
 ## User Experience
  
@@ -148,19 +148,6 @@ The user agents should adhere to these directives when determining how long as m
 ## Just-in-time Registration
 
 In development; see [payment handler issue 240](https://github.com/w3c/payment-handler/issues/240) and [pull request on Web App Manifest spec](https://github.com/w3c/manifest/pull/634). The browser may be able to leverage information in the payment method manifest to propose apps to the user that (1) the merchant accepts but (2) that the user has not yet registered with the browser.
-
-## `CanMakePaymentEvent` Implementation
-
-As of March 2018, implementation behavior around `CanMakePaymentEvent` is still evolving. Here is a summary of expectations. In what follows, "payment handler origin" refers to the origin of the service worker registration scope.
-
-* `CanMakePaymentEvent` is fired in the Payment Handler when:
-  * The payment method and payment handler share the same origin.
-  * If (a) the origins of the payment method and payment handler are different, and (b) in the [payment method manifest](https://w3c.github.io/payment-method-manifest/), `"supported_origins"` includes the origin of the payment handler.
-* `CanMakePaymentEvent` is not fired:
-  * For W3C-defined payment methods.
-  * If (a) the origins of the payment method and payment handler are different, and (b) in the [payment method manifest](https://w3c.github.io/payment-method-manifest/), `"supported_origins"` is absent or has the value `"*"`.
-
-For information on [fetching payment method manifests](https://w3c.github.io/payment-method-manifest/#fetch-pmm) (and the use of HTTP HEAD and GET), see the [Payment Method Manifest specification](https://w3c.github.io/payment-method-manifest/).
 
 ## OpenWindow instead of Redirects
 
