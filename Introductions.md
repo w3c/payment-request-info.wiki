@@ -36,4 +36,5 @@
 
 ## W3C
 
+* [Creating a Web Payment proof of concept](http://www.w3.org/2019/03/poc/poc-mini.pdf). This is an evolving slide deck.
 * [Web Payments Overview 1.0](https://www.w3.org/TR/webpayments-overview/)
