@@ -22,12 +22,16 @@
 * [How to accept Samsung Pay on your website, using Web Payments](https://medium.com/samsung-internet-dev/how-to-accept-samsung-pay-on-your-website-using-web-payments-c2fcd4d26c02)
 * [How to take payments on the web with the Payment Request API](https://medium.com/samsung-internet-dev/how-to-take-payments-on-the-web-with-the-payment-request-api-a523f6fc7c1f#.1xin5qiku)
 
+## Stripe
+
+* [Integrating the Payment Request API with a payment service provider](https://medium.com/dev-channel/integrating-the-payment-request-api-with-a-payment-service-provider-b6a23aa44bd6)
+
 ## Demos 
 
 ### Live demos
 
 * [Lyra Networks](https://webauthpay-demo.lyra-labs.fr/)
-* [Stripe: Integrating the Payment Request API with a payment service provider](https://medium.com/dev-channel/integrating-the-payment-request-api-with-a-payment-service-provider-b6a23aa44bd6)
+* [Stripe](https://github.com/stripe/stripe-payments-demo) - [running demo](https://stripe-payments-demo.appspot.com/)
 
 ### Videos
 
