@@ -27,6 +27,7 @@
 ### Live demos
 
 * [Lyra Networks](https://webauthpay-demo.lyra-labs.fr/)
+* [Stripe: Integrating the Payment Request API with a payment service provider](https://medium.com/dev-channel/integrating-the-payment-request-api-with-a-payment-service-provider-b6a23aa44bd6)
 
 ### Videos
 
