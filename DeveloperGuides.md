@@ -10,6 +10,7 @@ This is a list of developer guides for using Payment Request API. See also [Code
 * [Android payment app integration into Android web browsers](https://developers.google.com/web/fundamentals/payments/payment-apps-developer-guide/android-payment-apps)
 * [Build a custom PaymentRequest with point and click](https://paymentrequest.show/demo/)
 * [Integrating the Payment Request API with a payment service provider](https://medium.com/dev-channel/integrating-the-payment-request-api-with-a-payment-service-provider-b6a23aa44bd6)
+* [Web based payment apps developer guide](https://developers.google.com/web/fundamentals/payments/payment-apps-developer-guide/web-payment-apps)
 
 ## Microsoft
 
