@@ -49,4 +49,5 @@ This is a list of developer guides for using Payment Request API. See also [Code
 
 ## W3C
 
+* [PR API deployment FAQ](https://github.com/w3c/webpayments/wiki/prapi-deployment-faq)
 * [Payment Method Best Practice](https://github.com/w3c/payment-request-info/wiki/PaymentMethodPractice).
