@@ -82,6 +82,11 @@ It is important to protect user data and ensure that it is exchanged securely th
 * tokenization or encryption of information in the payment response.
 * regulatory requirements, such as whether data may be stored by a payment app.
 * links for developers to relevant rules defined for the payment method.
+
+### Billing and Shipping Addresses
+
+* Return the minimum amount of address information necessary for the payment method.
+* See the example of Basic Card for usage of a 'redact list'
    
 ### Payee Identity
  
